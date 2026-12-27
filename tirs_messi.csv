@@ -1,0 +1,1012 @@
+"match","saison","minute","x","y","resultat","partie_corps","type_tir","pression","xg"
+69238,"2009/2010",9,117.6,33.4,"Off T","Head","Open Play",FALSE,0.14223649
+69238,"2009/2010",13,107.4,29.1,"Blocked","Left Foot","Open Play",FALSE,0.07951905
+69238,"2009/2010",17,102.1,45.9,"Blocked","Left Foot","Open Play",FALSE,0.07546006
+69238,"2009/2010",25,114.2,36.8,"Wayward","Head","Open Play",TRUE,0.18962735
+69238,"2009/2010",29,110.9,51.1,"Off T","Right Foot","Open Play",FALSE,0.07846118
+69238,"2009/2010",45,104.7,54.1,"Saved","Left Foot","Open Play",FALSE,0.028683241
+69238,"2009/2010",77,114.5,38.9,"Blocked","Head","Open Play",TRUE,0.168521
+69238,"2009/2010",81,98.1,46.2,"Saved","Left Foot","Open Play",FALSE,0.06694731
+69238,"2009/2010",83,113.4,39,"Goal","Right Foot","Open Play",FALSE,0.69516
+69243,"2009/2010",30,99,43.8,"Blocked","Left Foot","Open Play",FALSE,0.059717406
+69243,"2009/2010",34,98.3,52.1,"Saved","Left Foot","Open Play",FALSE,0.038691938
+69243,"2009/2010",41,93.1,45,"Off T","Left Foot","Open Play",FALSE,0.045032978
+69243,"2009/2010",50,107.2,51.6,"Saved","Right Foot","Open Play",FALSE,0.0665766
+69243,"2009/2010",56,105.1,56.9,"Off T","Left Foot","Open Play",FALSE,0.035153076
+69243,"2009/2010",67,106,47.6,"Saved","Left Foot","Open Play",TRUE,0.103471816
+69243,"2009/2010",84,111.7,40,"Goal","Left Foot","Open Play",FALSE,0.1493208
+69243,"2009/2010",91,105,36.5,"Goal","Left Foot","Open Play",TRUE,0.46620432
+69241,"2009/2010",16,118.5,44.5,"Goal","Right Foot","Open Play",TRUE,0.49153805
+69241,"2009/2010",20,94.7,48.9,"Off T","Left Foot","Open Play",FALSE,0.027180368
+69241,"2009/2010",56,90.1,51.7,"Off T","Left Foot","Free Kick",FALSE,0.028991178
+69241,"2009/2010",92,112.8,49.1,"Goal","Right Foot","Open Play",FALSE,0.1559532
+69239,"2009/2010",4,103,34.2,"Goal","Left Foot","Open Play",FALSE,0.06346468
+69239,"2009/2010",37,113.8,40.9,"Off T","Left Foot","Open Play",FALSE,0.4201035
+69239,"2009/2010",57,102.9,30.8,"Off T","Left Foot","Open Play",FALSE,0.0646111
+69239,"2009/2010",57,109.6,37.3,"Saved","Left Foot","Open Play",FALSE,0.22213255
+69239,"2009/2010",61,100.8,49.6,"Blocked","Left Foot","Open Play",FALSE,0.045446236
+69239,"2009/2010",69,101.9,56.8,"Off T","Left Foot","Open Play",FALSE,0.025428243
+69257,"2009/2010",14,96.1,50.8,"Blocked","Left Foot","Free Kick",FALSE,0.06941811
+69257,"2009/2010",48,96.6,42.8,"Blocked","Left Foot","Open Play",FALSE,0.04114919
+69257,"2009/2010",82,103.6,32.2,"Post","Left Foot","Open Play",FALSE,0.062518716
+69253,"2009/2010",3,96.3,57.3,"Saved","Left Foot","Open Play",TRUE,0.01625586
+69253,"2009/2010",4,112.1,49.3,"Off T","Left Foot","Open Play",FALSE,0.22937296
+69253,"2009/2010",11,111.8,33.4,"Saved","Left Foot","Open Play",TRUE,0.06157684
+69253,"2009/2010",49,100.3,44.7,"Blocked","Right Foot","Open Play",FALSE,0.073455006
+69253,"2009/2010",53,100.9,34.1,"Saved","Left Foot","Open Play",FALSE,0.32039022
+69253,"2009/2010",68,106.4,41.1,"Saved","Left Foot","Open Play",FALSE,0.33455533
+69253,"2009/2010",79,107.9,43.9,"Goal","Left Foot","Open Play",FALSE,0.3943678
+69244,"2009/2010",6,97.9,43.2,"Saved","Left Foot","Open Play",FALSE,0.050199423
+69244,"2009/2010",18,112.5,28,"Goal","Left Foot","Open Play",TRUE,0.0922808
+69244,"2009/2010",37,110.5,27.9,"Blocked","Left Foot","Open Play",TRUE,0.048733585
+69244,"2009/2010",71,98.9,41.4,"Off T","Left Foot","Open Play",TRUE,0.08463404
+69244,"2009/2010",87,111.5,41.2,"Goal","Left Foot","Open Play",FALSE,0.3084858
+69277,"2009/2010",0,103.1,44.1,"Saved","Left Foot","Open Play",TRUE,0.08774885
+69277,"2009/2010",7,105.5,53.9,"Blocked","Left Foot","Open Play",FALSE,0.047541827
+69277,"2009/2010",31,103.1,47,"Blocked","Left Foot","Open Play",FALSE,0.07465291
+69277,"2009/2010",89,92.4,50.6,"Saved","Left Foot","Free Kick",FALSE,0.04310479
+69277,"2009/2010",91,109.7,50.9,"Saved","Right Foot","Open Play",TRUE,0.23424417
+69277,"2009/2010",91,107.1,57.7,"Saved","Left Foot","Open Play",TRUE,0.04245001
+69229,"2009/2010",79,113.3,42.8,"Goal","Head","Open Play",FALSE,0.44038737
+69229,"2009/2010",84,97.7,59.8,"Saved","Left Foot","Open Play",FALSE,0.009960766
+69219,"2009/2010",11,111.1,30,"Off T","Left Foot","Open Play",FALSE,0.24720028
+69219,"2009/2010",30,86.6,44.5,"Blocked","Left Foot","Free Kick",FALSE,0.02450213
+69219,"2009/2010",35,109.3,43.5,"Goal","Left Foot","Open Play",FALSE,0.11779082
+69219,"2009/2010",46,113.8,43.8,"Goal","Left Foot","Open Play",FALSE,0.50284076
+69219,"2009/2010",61,108.7,29.6,"Blocked","Left Foot","Open Play",FALSE,0.07435079
+69219,"2009/2010",74,100,31.1,"Goal","Left Foot","Open Play",FALSE,0.056232132
+69219,"2009/2010",82,114.7,37,"Off T","Head","Open Play",TRUE,0.7129223
+69218,"2009/2010",0,93.2,42.8,"Blocked","Left Foot","Open Play",FALSE,0.025807973
+69218,"2009/2010",8,107.9,52,"Off T","Right Foot","Open Play",FALSE,0.04382889
+69218,"2009/2010",20,107.5,31,"Saved","Left Foot","Open Play",TRUE,0.07254055
+69218,"2009/2010",26,100.4,45.8,"Goal","Left Foot","Open Play",TRUE,0.06027121
+69218,"2009/2010",41,100.5,41.2,"Blocked","Right Foot","Open Play",FALSE,0.040959217
+69218,"2009/2010",43,109.4,33.3,"Saved","Left Foot","Open Play",FALSE,0.11382612
+69218,"2009/2010",75,98.9,49.6,"Off T","Left Foot","Open Play",FALSE,0.04382732
+69218,"2009/2010",79,110.1,42.2,"Goal","Head","Open Play",FALSE,0.14876579
+69218,"2009/2010",84,106.4,43.9,"Saved","Head","Open Play",FALSE,0.16729018
+69250,"2009/2010",84,115,38.3,"Off T","Left Foot","Open Play",FALSE,0.24079898
+69250,"2009/2010",86,108.3,39.9,"Goal","Left Foot","Penalty",FALSE,0.7835
+69242,"2009/2010",16,97.1,48.4,"Saved","Left Foot","Open Play",FALSE,0.035513792
+69242,"2009/2010",17,115.6,28.1,"Saved","Left Foot","Open Play",FALSE,0.041242536
+69242,"2009/2010",21,107.6,44.2,"Off T","Left Foot","Open Play",TRUE,0.31334975
+69242,"2009/2010",61,112.8,37,"Goal","Right Foot","Open Play",FALSE,0.46591192
+69242,"2009/2010",75,105.1,35.9,"Goal","Left Foot","Open Play",FALSE,0.40232575
+69256,"2009/2010",8,112,50.9,"Off T","Left Foot","Open Play",FALSE,0.049717695
+69256,"2009/2010",14,100.3,40.1,"Saved","Right Foot","Open Play",FALSE,0.054200977
+69256,"2009/2010",60,96.8,32.1,"Blocked","Left Foot","Open Play",FALSE,0.045572657
+69298,"2009/2010",65,105.6,27.3,"Saved","Left Foot","Open Play",TRUE,0.045081504
+69298,"2009/2010",81,102.9,43.4,"Off T","Left Foot","Open Play",FALSE,0.26228082
+69259,"2009/2010",32,110.6,37.2,"Goal","Right Foot","Open Play",FALSE,0.121319234
+69259,"2009/2010",71,103.3,30.6,"Saved","Left Foot","Open Play",TRUE,0.121385776
+69259,"2009/2010",77,107.1,38,"Saved","Left Foot","Open Play",FALSE,0.15457101
+69224,"2009/2010",31,106,52,"Saved","Left Foot","Open Play",FALSE,0.14086944
+69224,"2009/2010",36,119,49.7,"Saved","Right Foot","Open Play",FALSE,0.021238683
+69224,"2009/2010",52,107.7,41.2,"Saved","Left Foot","Open Play",FALSE,0.13461837
+69224,"2009/2010",54,99.4,32.7,"Blocked","Left Foot","Free Kick",FALSE,0.09568905
+69224,"2009/2010",55,111.3,49.4,"Goal","Left Foot","Open Play",FALSE,0.26673695
+69224,"2009/2010",79,96.5,42.3,"Off T","Left Foot","Open Play",TRUE,0.058025442
+69224,"2009/2010",81,103.6,51.8,"Goal","Left Foot","Open Play",FALSE,0.06991366
+69224,"2009/2010",83,113.5,50.2,"Goal","Right Foot","Open Play",FALSE,0.18892889
+69210,"2009/2010",10,102,55.1,"Saved","Left Foot","Open Play",FALSE,0.036894687
+69210,"2009/2010",55,110.8,44.5,"Goal","Left Foot","Open Play",FALSE,0.1555981
+69210,"2009/2010",64,105.4,26.5,"Off T","Left Foot","Open Play",FALSE,0.083698265
+69220,"2009/2010",15,95.1,32.2,"Off T","Left Foot","Open Play",FALSE,0.04480897
+69220,"2009/2010",31,116.2,28.9,"Wayward","Left Foot","Open Play",TRUE,0.043406025
+69220,"2009/2010",59,66.3,52,"Saved Off Target","Left Foot","Open Play",FALSE,0.021996502
+69220,"2009/2010",64,107.1,32,"Off T","Left Foot","Open Play",FALSE,0.12803322
+69237,"2009/2010",10,97.2,39.4,"Blocked","Left Foot","Open Play",FALSE,0.04078541
+69237,"2009/2010",15,96.6,52.3,"Saved","Left Foot","Open Play",FALSE,0.024268402
+69237,"2009/2010",31,100.9,45.5,"Blocked","Left Foot","Open Play",TRUE,0.055083577
+69237,"2009/2010",33,95.8,44.8,"Saved","Left Foot","Open Play",TRUE,0.052987836
+69237,"2009/2010",45,101.8,28.6,"Saved","Right Foot","Open Play",FALSE,0.04350952
+69237,"2009/2010",89,94.6,40.3,"Off T","Left Foot","Open Play",TRUE,0.056065194
+69226,"2009/2010",17,108.3,58.2,"Blocked","Left Foot","Open Play",FALSE,0.0104725445
+69226,"2009/2010",26,114.6,38.3,"Wayward","Head","Open Play",TRUE,0.29500183
+69226,"2009/2010",32,100.6,61,"Blocked","Left Foot","Open Play",FALSE,0.009598485
+69226,"2009/2010",38,111.4,39.4,"Off T","Head","Open Play",FALSE,0.08620429
+69226,"2009/2010",41,100.4,47,"Goal","Left Foot","Free Kick",FALSE,0.083609626
+69226,"2009/2010",63,98.5,47.7,"Off T","Left Foot","Free Kick",FALSE,0.08000259
+69226,"2009/2010",65,114.5,37.2,"Goal","Left Foot","Open Play",TRUE,0.41138366
+69226,"2009/2010",68,111.6,38.7,"Off T","Head","Open Play",FALSE,0.17474389
+69226,"2009/2010",68,104.4,40.8,"Saved","Left Foot","Open Play",FALSE,0.16594233
+69226,"2009/2010",79,96.8,52.9,"Saved","Left Foot","Open Play",FALSE,0.028102992
+69226,"2009/2010",83,100.5,40.5,"Saved","Left Foot","Open Play",FALSE,0.05915868
+69252,"2009/2010",48,101.8,46.8,"Off T","Left Foot","Open Play",FALSE,0.06471616
+69252,"2009/2010",61,94.6,31.5,"Saved","Left Foot","Open Play",FALSE,0.055780403
+69255,"2009/2010",88,101.1,51.1,"Saved","Left Foot","Free Kick",FALSE,0.082910225
+69255,"2009/2010",90,98.8,54.4,"Off T","Left Foot","Open Play",FALSE,0.025446782
+69255,"2009/2010",92,105.5,45.7,"Saved","Right Foot","Open Play",FALSE,0.40072855
+69214,"2009/2010",61,94.4,36.8,"Saved","Left Foot","Open Play",FALSE,0.0435972
+69214,"2009/2010",88,95.6,41.7,"Saved","Left Foot","Free Kick",FALSE,0.07330938
+69262,"2009/2010",88,109.4,37.5,"Saved","Left Foot","Open Play",FALSE,0.18820469
+69240,"2009/2010",3,98.1,53.8,"Off T","Left Foot","Open Play",TRUE,0.029603705
+69240,"2009/2010",6,95.3,38.1,"Goal","Left Foot","Open Play",FALSE,0.03547427
+69240,"2009/2010",15,109.9,44.2,"Saved","Left Foot","Open Play",FALSE,0.09065503
+69240,"2009/2010",18,107.4,47.2,"Saved","Right Foot","Open Play",FALSE,0.16895351
+69240,"2009/2010",43,99.6,55.7,"Blocked","Left Foot","Open Play",FALSE,0.026264105
+69240,"2009/2010",80,98.3,57.2,"Saved","Left Foot","Open Play",TRUE,0.020844564
+69240,"2009/2010",94,100.1,52.2,"Off T","Left Foot","Open Play",FALSE,0.06049656
+69233,"2009/2010",10,101.4,56.9,"Saved","Left Foot","Open Play",FALSE,0.027085477
+69233,"2009/2010",42,99,35.2,"Off T","Left Foot","Open Play",FALSE,0.06759736
+69233,"2009/2010",82,102.8,50.4,"Saved","Left Foot","Open Play",FALSE,0.05650339
+69213,"2009/2010",59,98,49.1,"Off T","Left Foot","Open Play",FALSE,0.04095161
+69267,"2009/2010",90,110.5,25.3,"Post","Left Foot","Open Play",FALSE,0.048491735
+69288,"2009/2010",4,96,44,"Saved","Left Foot","Open Play",FALSE,0.036850397
+69288,"2009/2010",15,106.6,41.8,"Saved","Left Foot","Open Play",FALSE,0.42679414
+69288,"2009/2010",66,94.6,42.5,"Blocked","Left Foot","Open Play",FALSE,0.032094773
+69254,"2009/2010",7,105.4,47.9,"Blocked","Left Foot","Open Play",FALSE,0.0673969
+69254,"2009/2010",11,113.9,21.7,"Off T","Left Foot","Open Play",TRUE,0.0071378807
+69254,"2009/2010",23,101.7,42.7,"Goal","Left Foot","Open Play",FALSE,0.073057316
+69254,"2009/2010",62,101.6,41.6,"Goal","Left Foot","Open Play",FALSE,0.1058574
+69292,"2009/2010",15,112.9,40.6,"Goal","Left Foot","Open Play",FALSE,0.4356959
+69292,"2009/2010",93,103.9,50.2,"Goal","Right Foot","Open Play",FALSE,0.054579612
+69227,"2009/2010",4,111.2,40.9,"Goal","Head","Open Play",FALSE,0.11797912
+69227,"2009/2010",44,92,42.1,"Blocked","Left Foot","Free Kick",FALSE,0.052043058
+69227,"2009/2010",61,115.8,31.1,"Off T","Left Foot","Open Play",FALSE,0.11863089
+69227,"2009/2010",62,93.9,30.3,"Off T","Left Foot","Open Play",FALSE,0.020081418
+69227,"2009/2010",65,107.5,28.4,"Goal","Left Foot","Open Play",FALSE,0.0862925
+69227,"2009/2010",70,108.2,63.4,"Saved","Left Foot","Free Kick",FALSE,0.00807344
+69227,"2009/2010",77,101.2,50.3,"Goal","Left Foot","Open Play",FALSE,0.066343896
+69247,"2009/2010",10,91.2,39.2,"Blocked","Left Foot","Open Play",FALSE,0.030808445
+69247,"2009/2010",19,104.2,29.5,"Blocked","Left Foot","Open Play",FALSE,0.069334865
+69247,"2009/2010",20,116.3,41.1,"Off T","Left Foot","Open Play",FALSE,0.5688058
+69247,"2009/2010",43,103,48.3,"Blocked","Left Foot","Open Play",FALSE,0.040872645
+69247,"2009/2010",55,110.4,36.6,"Saved","Right Foot","Open Play",TRUE,0.19000888
+69247,"2009/2010",66,112.3,43.9,"Goal","Left Foot","Open Play",FALSE,0.32331184
+69221,"2009/2010",20,99.1,34.2,"Saved","Left Foot","Open Play",FALSE,0.05118391
+69221,"2009/2010",31,103.2,61.1,"Blocked","Left Foot","Open Play",FALSE,0.010196929
+69221,"2009/2010",34,109.6,27,"Blocked","Left Foot","Open Play",FALSE,0.038657572
+69221,"2009/2010",59,107.9,48.4,"Off T","Left Foot","Open Play",FALSE,0.08721745
+69221,"2009/2010",66,109.3,40.6,"Saved","Left Foot","Open Play",FALSE,0.18660858
+69221,"2009/2010",75,105.2,46.5,"Off T","Left Foot","Open Play",FALSE,0.07283689
+69276,"2010/2011",14,103.7,31.9,"Off T","Left Foot","Open Play",FALSE,0.13111527
+69276,"2010/2011",16,101.1,43,"Goal","Left Foot","Open Play",FALSE,0.11742877
+69276,"2010/2011",19,111.8,49.5,"Off T","Left Foot","Open Play",TRUE,0.1593922
+69276,"2010/2011",27,113.2,44.1,"Goal","Left Foot","Open Play",FALSE,0.36643136
+69276,"2010/2011",68,99,51.2,"Saved","Left Foot","Free Kick",FALSE,0.069189094
+69276,"2010/2011",72,108.2,44.6,"Saved","Head","Open Play",FALSE,0.051858045
+69276,"2010/2011",78,117.7,40.7,"Goal","Left Foot","Open Play",FALSE,0.7074262
+69304,"2010/2011",82,97.7,54.7,"Saved","Left Foot","Free Kick",FALSE,0.048267026
+69307,"2010/2011",27,117.3,30.3,"Saved to Post","Left Foot","Open Play",FALSE,0.07465282
+69307,"2010/2011",43,107.5,26.1,"Saved","Left Foot","Open Play",FALSE,0.062275976
+69307,"2010/2011",54,91.9,40,"Blocked","Left Foot","Open Play",FALSE,0.027742255
+69307,"2010/2011",64,107.7,29.5,"Goal","Left Foot","Open Play",FALSE,0.30908158
+69307,"2010/2011",83,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69271,"2010/2011",88,109.2,45.8,"Goal","Right Foot","Open Play",FALSE,0.19842288
+69305,"2010/2011",21,114.8,30.3,"Blocked","Left Foot","Open Play",TRUE,0.08130818
+69305,"2010/2011",28,102.3,34.7,"Off T","Left Foot","Open Play",FALSE,0.109619685
+69305,"2010/2011",34,118.6,50.6,"Saved","Right Foot","Open Play",FALSE,0.019695748
+69305,"2010/2011",52,108.3,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+69305,"2010/2011",91,110.2,35.9,"Goal","Left Foot","Open Play",TRUE,0.3422585
+69278,"2010/2011",31,118.4,32.9,"Off T","Left Foot","Open Play",FALSE,0.15413745
+69278,"2010/2011",41,109.9,46.5,"Saved","Left Foot","Open Play",FALSE,0.3621828
+69278,"2010/2011",44,118,50,"Saved","Right Foot","Open Play",FALSE,0.026634663
+69275,"2010/2011",8,104.1,29.1,"Saved","Left Foot","Open Play",TRUE,0.053975035
+69275,"2010/2011",9,104.8,42.4,"Off T","Right Foot","Open Play",FALSE,0.37490323
+69275,"2010/2011",59,97.3,40,"Saved","Left Foot","Open Play",FALSE,0.042795878
+69295,"2010/2011",32,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69295,"2010/2011",40,88.4,39.7,"Saved Off Target","Left Foot","Free Kick",FALSE,0.025466306
+69295,"2010/2011",77,102.9,32.9,"Saved","Right Foot","Open Play",FALSE,0.07080143
+69270,"2010/2011",22,114,47.9,"Goal","Left Foot","Open Play",FALSE,0.23055471
+69270,"2010/2011",43,114.5,50.7,"Off T","Left Foot","Open Play",TRUE,0.1403403
+69270,"2010/2011",73,107.3,35,"Off T","Left Foot","Open Play",FALSE,0.22248447
+69270,"2010/2011",86,98.1,46.5,"Saved","Left Foot","Open Play",FALSE,0.05232886
+69270,"2010/2011",86,109.3,46.2,"Saved","Left Foot","Open Play",FALSE,0.30106196
+69303,"2010/2011",7,111.1,40.3,"Saved","Left Foot","Open Play",FALSE,0.2210092
+69303,"2010/2011",8,102.9,26.4,"Off T","Left Foot","Open Play",FALSE,0.04168233
+69303,"2010/2011",20,118.3,49.2,"Blocked","Right Foot","Open Play",FALSE,0.036222752
+69303,"2010/2011",25,88,37.7,"Blocked","Left Foot","Free Kick",FALSE,0.02924813
+69245,"2010/2011",18,111.9,51.6,"Saved","Left Foot","Open Play",FALSE,0.19163021
+69245,"2010/2011",43,106.1,32,"Saved","Left Foot","Open Play",FALSE,0.07797879
+69245,"2010/2011",52,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+69245,"2010/2011",86,99.4,35.7,"Off T","Left Foot","Open Play",FALSE,0.16772148
+69287,"2010/2011",7,97.9,53.5,"Saved","Left Foot","Open Play",FALSE,0.017279062
+69287,"2010/2011",62,107,32.9,"Saved","Left Foot","Open Play",TRUE,0.16307299
+69287,"2010/2011",70,114.8,36.6,"Saved","Left Foot","Open Play",FALSE,0.24553531
+69296,"2010/2011",8,117.8,27.7,"Saved","Left Foot","Open Play",FALSE,0.016127786
+69296,"2010/2011",10,104.3,48.9,"Off T","Left Foot","Open Play",TRUE,0.05231323
+69296,"2010/2011",15,105.6,48,"Blocked","Left Foot","Open Play",TRUE,0.06928434
+69296,"2010/2011",46,107,65.4,"Saved","Left Foot","Free Kick",FALSE,0.0071043554
+69296,"2010/2011",67,103.2,33.6,"Off T","Left Foot","Open Play",FALSE,0.14714292
+69296,"2010/2011",68,102.7,39.4,"Off T","Left Foot","Open Play",FALSE,0.08575355
+69296,"2010/2011",75,96.1,46.7,"Saved","Left Foot","Open Play",FALSE,0.0386198
+69296,"2010/2011",85,116.1,51.2,"Saved","Right Foot","Open Play",TRUE,0.04451414
+69296,"2010/2011",86,103.4,34.7,"Goal","Left Foot","Open Play",FALSE,0.34364814
+69296,"2010/2011",88,117.7,37.8,"Goal","Left Foot","Open Play",FALSE,0.8728945
+69260,"2010/2011",45,113.7,34.8,"Blocked","Left Foot","Open Play",TRUE,0.2616171
+69260,"2010/2011",64,114,51,"Saved","Right Foot","Open Play",FALSE,0.1327137
+69269,"2010/2011",12,111.9,47.7,"Goal","Left Foot","Open Play",FALSE,0.22385837
+69269,"2010/2011",23,111.6,33.2,"Off T","Left Foot","Open Play",FALSE,0.14947873
+69269,"2010/2011",31,108.2,29.2,"Blocked","Left Foot","Open Play",FALSE,0.04051349
+69269,"2010/2011",85,112.5,37,"Saved","Left Foot","Open Play",FALSE,0.40643257
+69246,"2010/2011",3,96.4,42.5,"Off T","Left Foot","Open Play",FALSE,0.058822777
+69246,"2010/2011",37,105,49.5,"Blocked","Right Foot","Open Play",FALSE,0.05859321
+69246,"2010/2011",50,96.6,47.8,"Saved","Left Foot","Free Kick",FALSE,0.07688229
+69302,"2010/2011",28,115.8,27.3,"Blocked","Left Foot","Open Play",FALSE,0.025771858
+69302,"2010/2011",33,94.2,45.8,"Blocked","Left Foot","Open Play",FALSE,0.02937977
+69302,"2010/2011",38,104.3,47.4,"Off T","Left Foot","Open Play",FALSE,0.062300205
+69302,"2010/2011",46,112.5,49.1,"Goal","Left Foot","Open Play",FALSE,0.2117895
+69302,"2010/2011",75,101.5,31,"Blocked","Left Foot","Open Play",FALSE,0.05222289
+69302,"2010/2011",77,108.7,29.1,"Blocked","Left Foot","Open Play",FALSE,0.059935912
+69302,"2010/2011",77,116.9,29.7,"Post","Left Foot","Open Play",FALSE,0.055507638
+69302,"2010/2011",86,111.4,34.9,"Goal","Left Foot","Open Play",FALSE,0.32977897
+69282,"2010/2011",57,97.1,40.9,"Blocked","Left Foot","Open Play",TRUE,0.039094526
+69282,"2010/2011",66,105.3,29.1,"Off T","Left Foot","Open Play",FALSE,0.1043585
+69282,"2010/2011",70,99.7,57.4,"Off T","Left Foot","Open Play",FALSE,0.017334819
+69282,"2010/2011",77,114.2,43.5,"Goal","Right Foot","Open Play",FALSE,0.3711562
+69282,"2010/2011",81,109.1,28.4,"Saved","Left Foot","Open Play",FALSE,0.12525979
+69282,"2010/2011",87,101.7,42.1,"Blocked","Left Foot","Open Play",FALSE,0.057835914
+69282,"2010/2011",92,118.1,30,"Saved","Left Foot","Open Play",FALSE,0.018299062
+69274,"2010/2011",8,108.1,40.1,"Saved","Left Foot","Open Play",FALSE,0.35968286
+69274,"2010/2011",8,111.7,43.8,"Blocked","Left Foot","Open Play",FALSE,0.44276896
+69274,"2010/2011",8,114.8,46.7,"Saved","Left Foot","Open Play",FALSE,0.10985361
+69274,"2010/2011",30,109.2,45.6,"Off T","Left Foot","Open Play",FALSE,0.30841187
+69274,"2010/2011",49,96,60.4,"Saved","Left Foot","Free Kick",FALSE,0.009023703
+69274,"2010/2011",52,103.1,45.5,"Blocked","Left Foot","Open Play",FALSE,0.071853034
+69274,"2010/2011",60,103.2,30.1,"Off T","Left Foot","Open Play",FALSE,0.09495313
+69274,"2010/2011",76,108.3,37.6,"Goal","Left Foot","Open Play",FALSE,0.10029179
+69283,"2010/2011",30,108,33.4,"Off T","Left Foot","Open Play",TRUE,0.21347323
+69283,"2010/2011",37,111.4,43.3,"Goal","Head","Open Play",FALSE,0.29906103
+69280,"2010/2011",51,91.8,36.3,"Goal","Left Foot","Free Kick",FALSE,0.054817528
+69280,"2010/2011",87,107.2,31.4,"Saved","Left Foot","Open Play",FALSE,0.24740106
+69286,"2010/2011",2,104.6,50.5,"Goal","Right Foot","Open Play",FALSE,0.25181985
+69286,"2010/2011",28,106.2,47.4,"Blocked","Right Foot","Open Play",FALSE,0.21285559
+69286,"2010/2011",40,107.2,56.8,"Off T","Left Foot","Open Play",FALSE,0.032619953
+69286,"2010/2011",68,108,31.7,"Saved","Left Foot","Open Play",FALSE,0.16330858
+69291,"2010/2011",41,110.6,39.6,"Post","Head","Open Play",FALSE,0.18007718
+69291,"2010/2011",43,98.5,34,"Saved","Left Foot","Free Kick",FALSE,0.080191635
+69291,"2010/2011",68,110.5,32,"Saved","Left Foot","Open Play",FALSE,0.4413846
+69291,"2010/2011",82,100.1,27.2,"Blocked","Left Foot","Open Play",FALSE,0.023277177
+69291,"2010/2011",89,108.5,29.2,"Blocked","Left Foot","Open Play",FALSE,0.07338286
+69236,"2010/2011",20,99.6,40.4,"Goal","Left Foot","Open Play",FALSE,0.06515994
+69236,"2010/2011",22,97.6,44.9,"Blocked","Left Foot","Open Play",FALSE,0.042790405
+69236,"2010/2011",25,112.3,24.5,"Saved","Left Foot","Open Play",FALSE,0.011383953
+69236,"2010/2011",35,104.9,41.9,"Off T","Left Foot","Open Play",FALSE,0.06655725
+69236,"2010/2011",43,105.8,34.4,"Blocked","Right Foot","Open Play",FALSE,0.0688401
+69236,"2010/2011",46,114.3,51.7,"Off T","Head","Open Play",FALSE,0.07505436
+69236,"2010/2011",57,113.6,52.8,"Off T","Right Foot","Open Play",FALSE,0.05869049
+69236,"2010/2011",91,99.8,49.8,"Blocked","Left Foot","Open Play",FALSE,0.04324265
+69234,"2010/2011",27,115.3,52.3,"Wayward","Right Foot","Open Play",FALSE,0.055042017
+69234,"2010/2011",62,98.3,37.1,"Blocked","Left Foot","Free Kick",FALSE,0.0872098
+69272,"2010/2011",43,91.2,42.7,"Off T","Left Foot","Free Kick",FALSE,0.041767694
+69272,"2010/2011",49,106.3,31.5,"Blocked","Left Foot","Open Play",FALSE,0.085095495
+69272,"2010/2011",57,108.9,36.9,"Post","Left Foot","Open Play",FALSE,0.42140293
+69272,"2010/2011",68,108.1,63.6,"Off T","Left Foot","Free Kick",FALSE,0.007766358
+69272,"2010/2011",71,99.7,35.8,"Blocked","Left Foot","Open Play",FALSE,0.05384283
+69308,"2010/2011",13,113.1,36.2,"Saved","Head","Open Play",FALSE,0.12670262
+69308,"2010/2011",13,116.3,37.6,"Off T","Left Foot","Open Play",FALSE,0.26302305
+69308,"2010/2011",42,91.5,41.8,"Off T","Left Foot","Free Kick",FALSE,0.04676058
+69308,"2010/2011",57,115.5,50.2,"Goal","Right Foot","Open Play",FALSE,0.1429171
+69308,"2010/2011",82,114.1,42.6,"Goal","Left Foot","Open Play",FALSE,0.5440718
+69308,"2010/2011",85,106.5,44.6,"Blocked","Left Foot","Open Play",FALSE,0.30286774
+69299,"2010/2011",5,114.6,58.7,"Post","Left Foot","Open Play",TRUE,0.0072528347
+69299,"2010/2011",40,91.7,31.7,"Off T","Left Foot","Open Play",TRUE,0.022679137
+69299,"2010/2011",47,101.6,42.1,"Blocked","Left Foot","Open Play",FALSE,0.07062227
+69300,"2010/2011",26,107.8,31.1,"Blocked","Left Foot","Open Play",FALSE,0.06805939
+69300,"2010/2011",32,113.7,50.3,"Saved","Left Foot","Open Play",FALSE,0.20080243
+69300,"2010/2011",72,108.1,45.6,"Off T","Left Foot","Open Play",FALSE,0.2185708
+69300,"2010/2011",94,96.3,41.9,"Off T","Left Foot","Free Kick",FALSE,0.07728213
+69289,"2010/2011",3,112.8,31.7,"Goal","Left Foot","Open Play",FALSE,0.07959615
+69289,"2010/2011",33,102.2,38.8,"Off T","Left Foot","Open Play",TRUE,0.13866949
+69289,"2010/2011",53,114.3,30.1,"Blocked","Left Foot","Open Play",FALSE,0.052183952
+69289,"2010/2011",63,98.1,37.2,"Goal","Left Foot","Open Play",FALSE,0.06494375
+69263,"2010/2011",7,90.9,43.5,"Saved","Left Foot","Open Play",FALSE,0.024944203
+69263,"2010/2011",13,107.2,44.2,"Saved","Left Foot","Open Play",FALSE,0.08423155
+69263,"2010/2011",41,106.1,37.8,"Goal","Left Foot","Open Play",FALSE,0.44446823
+69263,"2010/2011",60,109.1,50.3,"Saved","Right Foot","Open Play",FALSE,0.16749062
+69263,"2010/2011",60,114.4,48.8,"Off T","Right Foot","Open Play",FALSE,0.2272218
+69263,"2010/2011",65,106.9,45.7,"Goal","Left Foot","Open Play",FALSE,0.064281926
+69306,"2010/2011",7,104,34.5,"Off T","Right Foot","Open Play",FALSE,0.045397006
+69306,"2010/2011",16,97.7,35.2,"Goal","Left Foot","Open Play",FALSE,0.074469835
+69306,"2010/2011",36,112.5,46.2,"Saved","Right Foot","Open Play",FALSE,0.17803942
+69306,"2010/2011",36,116.4,44,"Goal","Left Foot","Open Play",FALSE,0.49518985
+69306,"2010/2011",66,116,42.8,"Goal","Left Foot","Open Play",FALSE,0.85658824
+69248,"2010/2011",7,107.7,24.9,"Blocked","Left Foot","Open Play",TRUE,0.044545326
+69248,"2010/2011",50,103.1,39.9,"Wayward","Left Foot","Open Play",FALSE,0.07104885
+69248,"2010/2011",55,106.6,29.4,"Saved","Left Foot","Open Play",FALSE,0.067200065
+69248,"2010/2011",75,96.5,30.1,"Off T","Left Foot","Open Play",TRUE,0.03790001
+70220,"2011/2012",4,116.9,38.4,"Goal","Left Foot","Open Play",FALSE,0.6897564
+70220,"2011/2012",7,103.9,35.1,"Saved","Left Foot","Open Play",TRUE,0.099668145
+70220,"2011/2012",29,111,38.9,"Post","Head","Open Play",FALSE,0.21865807
+70220,"2011/2012",40,108.7,38.6,"Goal","Left Foot","Open Play",FALSE,0.2737709
+70220,"2011/2012",50,108.3,51.6,"Post","Left Foot","Open Play",TRUE,0.10445141
+70220,"2011/2012",59,112.3,35.6,"Saved","Left Foot","Open Play",FALSE,0.16537333
+70220,"2011/2012",78,108.7,41.9,"Goal","Left Foot","Open Play",FALSE,0.5026998
+70220,"2011/2012",86,109,63,"Saved","Left Foot","Free Kick",FALSE,0.007439192
+69328,"2011/2012",4,94.4,41.7,"Blocked","Left Foot","Free Kick",FALSE,0.06867906
+69328,"2011/2012",5,114.3,52.5,"Blocked","Right Foot","Open Play",FALSE,0.02554396
+69328,"2011/2012",21,118.3,34,"Goal","Left Foot","Open Play",FALSE,0.26694676
+69328,"2011/2012",25,107.8,48.6,"Blocked","Right Foot","Open Play",FALSE,0.10112635
+69328,"2011/2012",26,119,43.9,"Goal","Left Foot","Open Play",FALSE,0.6900706
+69328,"2011/2012",31,114.4,29.5,"Off T","Left Foot","Open Play",FALSE,0.11969748
+69328,"2011/2012",59,112.3,42.2,"Saved to Post","Head","Open Play",FALSE,0.14026114
+69328,"2011/2012",60,92.7,48.5,"Blocked","Left Foot","Free Kick",FALSE,0.05133307
+69328,"2011/2012",75,108.9,34.5,"Goal","Left Foot","Open Play",FALSE,0.067827545
+69328,"2011/2012",84,105.8,38.1,"Goal","Left Foot","Open Play",FALSE,0.582562
+69329,"2011/2012",46,103.4,51.7,"Blocked","Right Foot","Open Play",FALSE,0.047927275
+69329,"2011/2012",48,86.4,39.5,"Off T","Left Foot","Free Kick",FALSE,0.025590254
+69329,"2011/2012",55,109.1,37,"Off T","Head","Open Play",TRUE,0.09644033
+69329,"2011/2012",77,113.2,51.9,"Saved","Right Foot","Open Play",TRUE,0.0923341
+69329,"2011/2012",81,97.6,46.5,"Blocked","Left Foot","Open Play",FALSE,0.038976114
+69329,"2011/2012",94,108.2,40.3,"Saved","Left Foot","Penalty",FALSE,0.7835
+69329,"2011/2012",97,108.1,63.2,"Blocked","Left Foot","Free Kick",FALSE,0.0073000304
+70219,"2011/2012",17,108.6,48.5,"Blocked","Left Foot","Open Play",TRUE,0.112730116
+70219,"2011/2012",20,76.3,54.9,"Saved","Left Foot","Free Kick",FALSE,0.00569071
+70219,"2011/2012",38,109.6,30.1,"Goal","Left Foot","Open Play",TRUE,0.11290507
+70219,"2011/2012",57,91.2,33.7,"Blocked","Left Foot","Free Kick",FALSE,0.035993554
+70219,"2011/2012",80,111.1,41.2,"Off T","Left Foot","Open Play",FALSE,0.38517827
+70219,"2011/2012",85,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+70219,"2011/2012",88,107.2,35.3,"Blocked","Left Foot","Open Play",FALSE,0.10369597
+69331,"2011/2012",28,107.1,43.4,"Saved","Left Foot","Open Play",FALSE,0.3666435
+69331,"2011/2012",28,118.2,48,"Off T","Left Foot","Open Play",FALSE,0.08412135
+69331,"2011/2012",30,107.5,43.5,"Saved","Left Foot","Open Play",FALSE,0.27498874
+69331,"2011/2012",31,106.8,37.4,"Blocked","Left Foot","Open Play",FALSE,0.15827361
+69331,"2011/2012",42,114.1,49.1,"Goal","Right Foot","Open Play",FALSE,0.13569434
+69331,"2011/2012",65,106,30.4,"Blocked","Left Foot","Open Play",FALSE,0.080030434
+69337,"2011/2012",80,97.2,18,"Goal","Left Foot","Free Kick",FALSE,0.009725652
+69322,"2011/2012",15,94.4,31.1,"Saved","Left Foot","Free Kick",FALSE,0.06440633
+69322,"2011/2012",28,114.1,41.2,"Goal","Left Foot","Open Play",FALSE,0.53994554
+69322,"2011/2012",41,100.5,29.4,"Blocked","Left Foot","Open Play",FALSE,0.03446038
+69322,"2011/2012",44,99.7,37.9,"Blocked","Left Foot","Open Play",FALSE,0.068138875
+69322,"2011/2012",55,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69322,"2011/2012",64,100.9,35.6,"Saved","Left Foot","Open Play",FALSE,0.1376679
+69322,"2011/2012",79,106.3,31.4,"Blocked","Left Foot","Open Play",FALSE,0.109121785
+69322,"2011/2012",79,109,31.4,"Blocked","Left Foot","Open Play",FALSE,0.09815107
+69316,"2011/2012",4,108.4,42.7,"Saved","Left Foot","Open Play",FALSE,0.40328962
+69316,"2011/2012",16,115.3,29.2,"Saved","Left Foot","Open Play",FALSE,0.099750124
+69316,"2011/2012",42,94,48.4,"Blocked","Left Foot","Free Kick",FALSE,0.060361315
+69316,"2011/2012",58,106,37.9,"Saved","Right Foot","Open Play",TRUE,0.17575143
+69316,"2011/2012",62,112.6,49.1,"Blocked","Left Foot","Open Play",FALSE,0.23154242
+69316,"2011/2012",71,114.8,32,"Goal","Left Foot","Open Play",FALSE,0.17719804
+69316,"2011/2012",80,109.3,38.1,"Saved","Right Foot","Open Play",TRUE,0.17595989
+69332,"2011/2012",31,111.4,27.8,"Off T","Left Foot","Open Play",FALSE,0.115025535
+69332,"2011/2012",49,115.2,52.4,"Goal","Left Foot","Open Play",FALSE,0.088816725
+69332,"2011/2012",77,106.5,24.8,"Off T","Left Foot","Open Play",FALSE,0.030155456
+69335,"2011/2012",8,99.6,40.8,"Blocked","Left Foot","Open Play",TRUE,0.06423109
+69335,"2011/2012",32,107,40.8,"Goal","Head","Open Play",FALSE,0.12868044
+69335,"2011/2012",50,103.8,42.7,"Goal","Left Foot","Open Play",FALSE,0.14042059
+69335,"2011/2012",73,94,36.2,"Post","Left Foot","Free Kick",FALSE,0.06922965
+69335,"2011/2012",80,113.2,30.6,"Goal","Left Foot","Open Play",FALSE,0.27908537
+69335,"2011/2012",89,108.6,41.9,"Saved","Head","Open Play",FALSE,0.17031346
+69335,"2011/2012",90,111.6,49.9,"Saved","Left Foot","Open Play",FALSE,0.19448547
+69330,"2011/2012",25,99.6,51.9,"Off T","Left Foot","Open Play",FALSE,0.023317473
+69330,"2011/2012",59,110.3,52.7,"Saved","Left Foot","Open Play",FALSE,0.09944472
+69330,"2011/2012",69,100.8,59.3,"Blocked","Left Foot","Free Kick",FALSE,0.01382379
+69330,"2011/2012",90,104.7,34.8,"Goal","Left Foot","Open Play",FALSE,0.14228857
+69297,"2011/2012",14,107.7,45.3,"Saved","Left Foot","Open Play",FALSE,0.46179003
+69297,"2011/2012",25,112.5,50.7,"Goal","Left Foot","Open Play",FALSE,0.18180928
+69297,"2011/2012",53,111.9,32.8,"Saved","Left Foot","Open Play",FALSE,0.2883664
+69297,"2011/2012",72,99.3,30.9,"Off T","Left Foot","Free Kick",FALSE,0.07717137
+69297,"2011/2012",75,102.2,38,"Blocked","Left Foot","Open Play",FALSE,0.05591993
+69297,"2011/2012",77,109.3,29.9,"Goal","Left Foot","Open Play",TRUE,0.063959636
+69297,"2011/2012",90,115.1,28.9,"Goal","Left Foot","Open Play",TRUE,0.096354395
+69325,"2011/2012",12,109.2,28.2,"Saved","Left Foot","Open Play",TRUE,0.20304254
+69325,"2011/2012",12,102.1,25,"Blocked","Right Foot","Open Play",FALSE,0.037946347
+69325,"2011/2012",24,91.8,57.1,"Goal","Left Foot","Free Kick",FALSE,0.009229986
+69325,"2011/2012",28,111.9,27.5,"Blocked","Left Foot","Open Play",FALSE,0.03829175
+69325,"2011/2012",30,85.8,34.6,"Blocked","Left Foot","Free Kick",FALSE,0.024420386
+69325,"2011/2012",54,91.5,37.9,"Off T","Left Foot","Free Kick",FALSE,0.05183518
+69325,"2011/2012",58,112.1,29.7,"Off T","Left Foot","Open Play",TRUE,0.121261604
+69325,"2011/2012",78,104,33.6,"Post","Left Foot","Open Play",TRUE,0.055093292
+69325,"2011/2012",84,101,41.7,"Blocked","Left Foot","Open Play",FALSE,0.06462471
+69324,"2011/2012",58,98.3,44.1,"Blocked","Left Foot","Open Play",FALSE,0.052641302
+70225,"2011/2012",10,102.6,41.5,"Saved","Left Foot","Open Play",FALSE,0.07748783
+70225,"2011/2012",16,105.1,51.4,"Goal","Left Foot","Open Play",FALSE,0.08757612
+70225,"2011/2012",52,110.1,33.8,"Off T","Left Foot","Open Play",FALSE,0.098805256
+70225,"2011/2012",66,110.6,33.5,"Goal","Left Foot","Open Play",FALSE,0.24849044
+70225,"2011/2012",81,117.8,26.2,"Saved Off Target","Left Foot","Open Play",FALSE,0.011094393
+70225,"2011/2012",85,117.8,47.8,"Goal","Left Foot","Open Play",FALSE,0.17924494
+69293,"2011/2012",10,117.5,47.9,"Goal","Right Foot","Open Play",FALSE,0.45622295
+69293,"2011/2012",11,109.9,43.9,"Blocked","Left Foot","Open Play",FALSE,0.10596524
+69293,"2011/2012",41,112.5,33.7,"Blocked","Right Foot","Open Play",FALSE,0.20379446
+69293,"2011/2012",52,110.8,29.6,"Saved","Left Foot","Open Play",TRUE,0.062389534
+69293,"2011/2012",58,99.3,65.7,"Saved","Left Foot","Free Kick",FALSE,0.007857417
+69293,"2011/2012",67,107.1,45.2,"Goal","Right Foot","Open Play",FALSE,0.28245136
+69293,"2011/2012",73,103.4,44.7,"Off T","Left Foot","Open Play",FALSE,0.08931164
+70223,"2011/2012",19,97.3,40.8,"Saved","Left Foot","Open Play",FALSE,0.048179146
+70223,"2011/2012",89,114.2,55.1,"Off T","Left Foot","Open Play",FALSE,0.01472759
+69333,"2011/2012",16,102.7,36.7,"Blocked","Left Foot","Open Play",FALSE,0.12521175
+69333,"2011/2012",19,95.7,46.9,"Saved","Left Foot","Free Kick",FALSE,0.07126159
+69333,"2011/2012",54,110.9,52.6,"Goal","Left Foot","Open Play",FALSE,0.15610899
+69333,"2011/2012",57,108.4,38,"Off T","Left Foot","Open Play",FALSE,0.26390967
+69333,"2011/2012",67,112.8,43.8,"Blocked","Left Foot","Open Play",FALSE,0.32555437
+69333,"2011/2012",76,115.6,33.3,"Off T","Left Foot","Open Play",FALSE,0.50810057
+69264,"2011/2012",67,92,52.8,"Saved","Left Foot","Free Kick",FALSE,0.030351644
+69264,"2011/2012",68,98.3,31.9,"Off T","Left Foot","Open Play",TRUE,0.0506659
+69264,"2011/2012",75,102.4,37.9,"Blocked","Right Foot","Open Play",FALSE,0.058204886
+69264,"2011/2012",75,115.9,52.5,"Saved","Right Foot","Open Play",FALSE,0.04086681
+69343,"2011/2012",16,114.9,43.4,"Off T","Head","Open Play",FALSE,0.6887538
+69343,"2011/2012",24,107.4,41.7,"Off T","Left Foot","Open Play",FALSE,0.17506313
+69343,"2011/2012",43,103.9,36.2,"Goal","Left Foot","Open Play",FALSE,0.22119379
+69343,"2011/2012",78,108.8,41.6,"Off T","Left Foot","Open Play",FALSE,0.199647
+69343,"2011/2012",85,115.5,51.2,"Saved","Right Foot","Open Play",FALSE,0.060735893
+69340,"2011/2012",34,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69340,"2011/2012",51,98.1,51.8,"Blocked","Left Foot","Open Play",FALSE,0.028737662
+69340,"2011/2012",56,87.3,54.8,"Blocked","Left Foot","Free Kick",FALSE,0.007999577
+69340,"2011/2012",58,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+69340,"2011/2012",63,112.1,41.8,"Goal","Left Foot","Open Play",FALSE,0.9847111
+69340,"2011/2012",83,113.6,31.8,"Off T","Head","Open Play",TRUE,0.054231457
+69265,"2011/2012",52,100,48.2,"Blocked","Left Foot","Open Play",FALSE,0.045903683
+69265,"2011/2012",76,106.7,43.1,"Saved","Head","Open Play",FALSE,0.08061325
+69265,"2011/2012",85,96.6,45.8,"Saved","Left Foot","Open Play",FALSE,0.046401348
+69265,"2011/2012",87,110,42.6,"Off T","Left Foot","Open Play",TRUE,0.11348153
+69265,"2011/2012",92,94.2,50.2,"Blocked","Left Foot","Free Kick",FALSE,0.04982515
+69319,"2011/2012",17,98.6,58.1,"Off T","Left Foot","Open Play",FALSE,0.016085055
+69319,"2011/2012",36,106.5,27.4,"Blocked","Left Foot","Open Play",FALSE,0.046107616
+69319,"2011/2012",90,89.9,44.6,"Post","Left Foot","Free Kick",FALSE,0.04361063
+69334,"2011/2012",6,105.5,48.6,"Saved","Left Foot","Open Play",TRUE,0.083370544
+69334,"2011/2012",62,90.2,38.4,"Off T","Left Foot","Free Kick",FALSE,0.030777453
+69327,"2011/2012",11,113,40.7,"Goal","Left Foot","Open Play",FALSE,0.4453218
+69327,"2011/2012",54,104.1,32.4,"Saved","Left Foot","Open Play",FALSE,0.05734981
+69327,"2011/2012",71,94.8,43.1,"Blocked","Left Foot","Free Kick",FALSE,0.08141676
+69327,"2011/2012",84,105.4,39.5,"Blocked","Left Foot","Open Play",FALSE,0.121659085
+69327,"2011/2012",85,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69315,"2011/2012",7,96.7,52.3,"Off T","Left Foot","Free Kick",FALSE,0.054676086
+69315,"2011/2012",12,108.2,27.7,"Blocked","Left Foot","Open Play",FALSE,0.058872804
+69315,"2011/2012",55,101.5,52.9,"Saved","Left Foot","Open Play",FALSE,0.033375714
+69315,"2011/2012",75,96.1,35.2,"Blocked","Left Foot","Open Play",FALSE,0.046589363
+69315,"2011/2012",88,100.6,39.8,"Blocked","Right Foot","Open Play",FALSE,0.056785878
+69315,"2011/2012",93,112.6,48.9,"Post","Right Foot","Open Play",FALSE,0.3240127
+69336,"2011/2012",9,99.3,58.1,"Saved","Left Foot","Open Play",FALSE,0.018483154
+69336,"2011/2012",26,113,50.1,"Saved","Left Foot","Open Play",FALSE,0.18072572
+69336,"2011/2012",37,106.5,40.9,"Blocked","Left Foot","Open Play",FALSE,0.08715599
+69336,"2011/2012",49,99.9,33.6,"Saved","Left Foot","Open Play",FALSE,0.048726067
+69326,"2011/2012",24,106.8,35.2,"Goal","Left Foot","Open Play",FALSE,0.42351434
+69326,"2011/2012",75,91.4,53.4,"Blocked","Left Foot","Free Kick",FALSE,0.02704379
+69326,"2011/2012",88,93.5,29.8,"Off T","Left Foot","Free Kick",FALSE,0.05095438
+69268,"2011/2012",16,116,27.9,"Saved","Left Foot","Open Play",TRUE,0.033302784
+69268,"2011/2012",18,84.8,45.7,"Saved","Left Foot","Free Kick",FALSE,0.013822085
+69268,"2011/2012",51,114.9,48.6,"Goal","Right Foot","Open Play",FALSE,0.7837052
+69268,"2011/2012",68,104.2,29.6,"Saved","Left Foot","Open Play",FALSE,0.103052564
+69268,"2011/2012",73,115,41.6,"Goal","Left Foot","Open Play",FALSE,0.62202954
+69320,"2011/2012",11,93.2,46,"Goal","Left Foot","Free Kick",FALSE,0.057182632
+69320,"2011/2012",45,95.2,22.2,"Off T","Left Foot","Free Kick",FALSE,0.012479394
+69320,"2011/2012",63,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+69320,"2011/2012",73,111.3,25.3,"Goal","Left Foot","Open Play",FALSE,0.06308532
+69320,"2011/2012",78,108.2,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69320,"2011/2012",87,104.6,49.5,"Off T","Left Foot","Open Play",FALSE,0.29808435
+69312,"2011/2012",76,118.1,51.2,"Post","Right Foot","Open Play",FALSE,0.012421925
+69314,"2011/2012",12,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69314,"2011/2012",20,113.3,42.9,"Goal","Right Foot","Open Play",FALSE,0.5055249
+69314,"2011/2012",29,107.4,38.2,"Goal","Left Foot","Open Play",FALSE,0.20503017
+69314,"2011/2012",52,108.9,49.7,"Blocked","Right Foot","Open Play",FALSE,0.06406333
+69314,"2011/2012",55,96.4,47.8,"Off T","Left Foot","Open Play",FALSE,0.043181375
+69314,"2011/2012",77,97.5,49.2,"Saved","Left Foot","Free Kick",FALSE,0.07449219
+69314,"2011/2012",79,102.6,50.8,"Blocked","Left Foot","Open Play",TRUE,0.044739038
+69314,"2011/2012",83,112.1,34.7,"Off T","Head","Open Play",FALSE,0.13386339
+69318,"2011/2012",9,103.5,41,"Blocked","Left Foot","Open Play",FALSE,0.07645472
+69318,"2011/2012",12,103.5,52.3,"Off T","Left Foot","Open Play",TRUE,0.04679594
+69318,"2011/2012",58,105,42.3,"Blocked","Left Foot","Open Play",TRUE,0.1863717
+69318,"2011/2012",82,96.3,45.7,"Blocked","Left Foot","Open Play",FALSE,0.036322307
+69338,"2011/2012",10,99.4,30.7,"Off T","Left Foot","Open Play",FALSE,0.028105268
+69338,"2011/2012",16,104.3,32,"Off T","Left Foot","Open Play",FALSE,0.38916886
+69338,"2011/2012",69,87.8,35.2,"Blocked","Left Foot","Free Kick",FALSE,0.02957977
+69338,"2011/2012",86,110.8,30.6,"Saved","Left Foot","Open Play",TRUE,0.38114092
+69338,"2011/2012",88,105.2,28.1,"Saved","Left Foot","Open Play",FALSE,0.03634395
+70224,"2011/2012",15,115.5,37.2,"Goal","Left Foot","Open Play",FALSE,0.6221316
+70224,"2011/2012",20,90.7,33.7,"Blocked","Left Foot","Free Kick",FALSE,0.041165918
+70224,"2011/2012",44,119,48.4,"Saved","Right Foot","Open Play",FALSE,0.022866553
+70224,"2011/2012",44,100.5,51,"Off T","Left Foot","Open Play",FALSE,0.029854288
+70224,"2011/2012",46,113.6,34.8,"Post","Left Foot","Open Play",FALSE,0.25496086
+70224,"2011/2012",55,94,58,"Blocked","Left Foot","Free Kick",FALSE,0.009065946
+70224,"2011/2012",88,103.9,34.5,"Goal","Left Foot","Open Play",FALSE,0.07042983
+70221,"2011/2012",8,111.8,38,"Wayward","Head","Open Play",TRUE,0.2573991
+70221,"2011/2012",8,114.1,30.9,"Off T","Left Foot","Open Play",TRUE,0.06604153
+70221,"2011/2012",27,86.3,33.3,"Blocked","Left Foot","Free Kick",FALSE,0.02658139
+70221,"2011/2012",60,108,30.5,"Blocked","Left Foot","Open Play",TRUE,0.03748272
+70221,"2011/2012",63,102.1,37.1,"Goal","Left Foot","Open Play",FALSE,0.093685366
+70221,"2011/2012",68,96.8,39.9,"Off T","Left Foot","Free Kick",FALSE,0.087020144
+70221,"2011/2012",71,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+69323,"2011/2012",14,103.7,35.8,"Blocked","Left Foot","Open Play",FALSE,0.0714954
+69323,"2011/2012",24,85.7,45.7,"Saved","Left Foot","Free Kick",FALSE,0.022008102
+69323,"2011/2012",41,103.5,30.6,"Saved","Left Foot","Open Play",FALSE,0.04700032
+69323,"2011/2012",49,105.2,34.3,"Blocked","Left Foot","Open Play",FALSE,0.08063659
+69323,"2011/2012",57,108.1,40.2,"Goal","Left Foot","Penalty",FALSE,0.7835
+69323,"2011/2012",73,97.1,38.9,"Saved","Left Foot","Open Play",FALSE,0.044700842
+70263,"2012/2013",24,111.6,36.3,"Goal","Left Foot","Open Play",FALSE,0.41943258
+70263,"2012/2013",35,93,35.6,"Off T","Left Foot","Free Kick",FALSE,0.056801297
+70263,"2012/2013",53,103.8,46.1,"Saved","Left Foot","Open Play",FALSE,0.07778664
+70263,"2012/2013",69,107.3,31.9,"Goal","Right Foot","Open Play",FALSE,0.0994071
+70263,"2012/2013",90,108.2,39,"Off T","Head","Open Play",FALSE,0.26698005
+266015,"2012/2013",10,91.9,53.6,"Saved","Left Foot","Free Kick",FALSE,0.031864334
+266015,"2012/2013",10,96.8,58.5,"Blocked","Left Foot","Open Play",TRUE,0.008886958
+266015,"2012/2013",33,110.9,34.1,"Saved","Head","Open Play",FALSE,0.0687262
+266015,"2012/2013",35,100.4,29.8,"Post","Left Foot","Free Kick",FALSE,0.07444903
+266015,"2012/2013",58,109.7,47,"Off T","Right Foot","Open Play",FALSE,0.17816395
+266015,"2012/2013",58,103.3,31.9,"Goal","Left Foot","Open Play",FALSE,0.07052952
+266015,"2012/2013",71,97.2,41.9,"Off T","Left Foot","Open Play",FALSE,0.07637419
+70270,"2012/2013",5,112.2,28.4,"Blocked","Left Foot","Open Play",TRUE,0.051418465
+70270,"2012/2013",35,109.9,29.2,"Blocked","Left Foot","Open Play",FALSE,0.064381994
+70270,"2012/2013",38,105.2,26.8,"Blocked","Left Foot","Open Play",FALSE,0.041646324
+70270,"2012/2013",64,108.2,46.6,"Saved","Left Foot","Open Play",FALSE,0.22243157
+70270,"2012/2013",84,105.9,44,"Saved","Left Foot","Open Play",FALSE,0.06027521
+70270,"2012/2013",90,108.6,31,"Saved to Post","Left Foot","Open Play",FALSE,0.21330543
+70281,"2012/2013",59,96.1,55.7,"Goal","Left Foot","Free Kick",FALSE,0.04325763
+70281,"2012/2013",68,98.8,28.8,"Post","Left Foot","Free Kick",FALSE,0.069354914
+70281,"2012/2013",70,114.5,37.9,"Goal","Left Foot","Open Play",FALSE,0.77516687
+70281,"2012/2013",92,108.3,29.6,"Saved","Left Foot","Open Play",FALSE,0.31365892
+70308,"2012/2013",10,106.6,38.7,"Wayward","Left Foot","Open Play",FALSE,0.24306673
+70308,"2012/2013",14,110.3,27,"Saved","Left Foot","Open Play",FALSE,0.08274284
+70308,"2012/2013",18,110.4,51,"Saved","Left Foot","Open Play",FALSE,0.07945375
+70308,"2012/2013",49,89.4,42.8,"Off T","Left Foot","Free Kick",FALSE,0.03449269
+70308,"2012/2013",69,99.9,44.5,"Blocked","Left Foot","Open Play",FALSE,0.045228645
+70282,"2012/2013",38,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+70282,"2012/2013",49,108,30.7,"Blocked","Right Foot","Open Play",FALSE,0.05635282
+70282,"2012/2013",57,90.6,39.3,"Off T","Left Foot","Open Play",FALSE,0.022443146
+70282,"2012/2013",78,82,39.8,"Blocked","Left Foot","Free Kick",FALSE,0.0059459344
+70282,"2012/2013",90,99.4,28.6,"Blocked","Left Foot","Open Play",FALSE,0.040104333
+266724,"2012/2013",43,96.4,39.7,"Goal","Left Foot","Open Play",FALSE,0.05530537
+266724,"2012/2013",56,95.1,48.8,"Off T","Left Foot","Free Kick",FALSE,0.06264175
+266724,"2012/2013",69,103.9,33.5,"Goal","Left Foot","Open Play",FALSE,0.09702
+266724,"2012/2013",87,104.6,36.4,"Saved Off Target","Left Foot","Open Play",FALSE,0.08354393
+70272,"2012/2013",17,109.6,50.2,"Goal","Left Foot","Open Play",TRUE,0.11964689
+70272,"2012/2013",31,102.5,35.2,"Saved","Right Foot","Open Play",TRUE,0.125402
+70304,"2012/2013",17,99.3,36.9,"Goal","Left Foot","Open Play",FALSE,0.1336045
+70304,"2012/2013",24,114.2,31,"Saved","Left Foot","Open Play",FALSE,0.19504578
+70304,"2012/2013",42,107.5,51.5,"Goal","Right Foot","Open Play",FALSE,0.1027785
+70304,"2012/2013",52,94.3,49.6,"Post","Left Foot","Free Kick",FALSE,0.062152702
+70304,"2012/2013",76,104.9,26.7,"Goal","Left Foot","Open Play",FALSE,0.058914617
+70280,"2012/2013",21,94.8,41.1,"Off T","Left Foot","Open Play",FALSE,0.027116265
+70280,"2012/2013",38,99.4,53.1,"Blocked","Left Foot","Open Play",FALSE,0.032328613
+70280,"2012/2013",46,105.8,29.2,"Goal","Left Foot","Open Play",FALSE,0.13148679
+70280,"2012/2013",51,112.8,34.5,"Goal","Left Foot","Open Play",FALSE,0.10991284
+70280,"2012/2013",90,94.5,50.2,"Saved","Left Foot","Open Play",TRUE,0.021377062
+70296,"2012/2013",22,90.9,33.2,"Blocked","Left Foot","Free Kick",FALSE,0.038303446
+70296,"2012/2013",28,95.5,36.5,"Off T","Left Foot","Open Play",FALSE,0.036579456
+70296,"2012/2013",56,98.4,35.2,"Goal","Left Foot","Open Play",FALSE,0.05622215
+70296,"2012/2013",87,110.9,45.1,"Goal","Left Foot","Open Play",FALSE,0.45851114
+70297,"2012/2013",7,111.8,41.5,"Off T","Head","Open Play",FALSE,0.35296798
+70297,"2012/2013",12,112.1,33.2,"Goal","Left Foot","Open Play",TRUE,0.10442012
+70297,"2012/2013",30,111.1,37.5,"Post","Left Foot","Open Play",FALSE,0.23155457
+70297,"2012/2013",36,111.2,36.1,"Off T","Head","Open Play",FALSE,0.18790196
+70297,"2012/2013",56,115.3,33.3,"Blocked","Left Foot","Open Play",FALSE,0.19301099
+70297,"2012/2013",62,99.7,46.6,"Saved","Left Foot","Open Play",FALSE,0.06749114
+70297,"2012/2013",88,109.1,38.3,"Off T","Head","Open Play",FALSE,0.079535455
+266433,"2012/2013",14,114.6,31.7,"Wayward","Left Foot","Open Play",FALSE,0.049507238
+266433,"2012/2013",28,108.1,39.9,"Goal","Left Foot","Penalty",FALSE,0.7835
+266433,"2012/2013",80,89.7,48.5,"Post","Left Foot","Free Kick",FALSE,0.032659505
+266433,"2012/2013",85,86.6,38.6,"Off T","Left Foot","Free Kick",FALSE,0.022047536
+266433,"2012/2013",90,106,26.7,"Saved","Left Foot","Open Play",FALSE,0.055685688
+70256,"2012/2013",32,85.2,37.7,"Blocked","Left Foot","Free Kick",FALSE,0.02260642
+70256,"2012/2013",41,95.7,36.6,"Saved","Left Foot","Free Kick",FALSE,0.08455028
+70256,"2012/2013",65,109.1,53.4,"Blocked","Right Foot","Open Play",FALSE,0.02818307
+70256,"2012/2013",72,108.9,39.4,"Goal","Left Foot","Open Play",FALSE,0.099627316
+70259,"2012/2013",10,104.4,43.9,"Goal","Left Foot","Open Play",FALSE,0.079139665
+70259,"2012/2013",15,102,35.4,"Blocked","Right Foot","Open Play",FALSE,0.045743115
+70259,"2012/2013",15,111.1,34.1,"Goal","Left Foot","Open Play",TRUE,0.1191255
+70259,"2012/2013",16,105.6,40.4,"Off T","Head","Open Play",FALSE,0.103077754
+70259,"2012/2013",35,108.8,30.9,"Saved","Left Foot","Open Play",TRUE,0.08166944
+70259,"2012/2013",51,108.7,30.5,"Off T","Left Foot","Open Play",TRUE,0.09949608
+70259,"2012/2013",68,92.2,33.7,"Blocked","Left Foot","Free Kick",FALSE,0.05639885
+70259,"2012/2013",81,102.2,38.6,"Saved","Left Foot","Open Play",FALSE,0.11160245
+70260,"2012/2013",10,117.2,44.6,"Goal","Right Foot","Open Play",FALSE,0.5031542
+70260,"2012/2013",27,108.2,40.2,"Goal","Left Foot","Penalty",FALSE,0.7835
+70260,"2012/2013",30,105.4,51.2,"Blocked","Left Foot","Open Play",FALSE,0.057339743
+70260,"2012/2013",37,111.4,34.7,"Post","Head","Open Play",TRUE,0.07164306
+70260,"2012/2013",55,112.1,28.3,"Goal","Left Foot","Open Play",FALSE,0.25892705
+70260,"2012/2013",57,113.6,38.2,"Goal","Left Foot","Open Play",TRUE,0.31130436
+70260,"2012/2013",77,105.3,39.2,"Blocked","Left Foot","Open Play",FALSE,0.06184872
+70276,"2012/2013",19,106.5,24.8,"Off T","Left Foot","Open Play",TRUE,0.060336683
+70276,"2012/2013",33,104.8,62.9,"Off T","Left Foot","Free Kick",FALSE,0.0076271626
+70276,"2012/2013",47,105.2,39.8,"Goal","Left Foot","Open Play",TRUE,0.08127289
+70276,"2012/2013",63,104.3,29.4,"Off T","Left Foot","Open Play",FALSE,0.18687177
+70276,"2012/2013",70,87.9,31.1,"Saved","Left Foot","Free Kick",FALSE,0.025322212
+70276,"2012/2013",84,100.2,37.7,"Off T","Left Foot","Open Play",FALSE,0.13353394
+70276,"2012/2013",88,115.7,50.6,"Goal","Right Foot","Open Play",FALSE,0.419632
+70287,"2012/2013",4,110.2,30,"Off T","Left Foot","Open Play",FALSE,0.1969648
+70287,"2012/2013",6,102,41.5,"Goal","Left Foot","Open Play",FALSE,0.08866759
+70287,"2012/2013",38,95.5,29.7,"Post","Left Foot","Open Play",TRUE,0.09265853
+70287,"2012/2013",43,107.5,25.4,"Saved","Left Foot","Open Play",FALSE,0.05409952
+70287,"2012/2013",71,91,22.2,"Off T","Left Foot","Free Kick",FALSE,0.007734602
+70284,"2012/2013",16,88.9,33,"Saved","Left Foot","Free Kick",FALSE,0.026898129
+70284,"2012/2013",41,101.2,35.2,"Off T","Left Foot","Open Play",FALSE,0.100241356
+70284,"2012/2013",53,88.9,33.3,"Blocked","Left Foot","Free Kick",FALSE,0.03279546
+70275,"2012/2013",12,107.5,30.5,"Saved","Left Foot","Open Play",FALSE,0.09595823
+70275,"2012/2013",27,111.7,41.6,"Blocked","Left Foot","Open Play",FALSE,0.15854979
+70275,"2012/2013",55,96.8,46.8,"Blocked","Left Foot","Open Play",FALSE,0.046473145
+70275,"2012/2013",60,86.8,46.3,"Saved","Left Foot","Free Kick",FALSE,0.023659658
+70275,"2012/2013",73,99.7,27.3,"Blocked","Left Foot","Free Kick",FALSE,0.06640062
+70286,"2012/2013",15,108.6,38.8,"Off T","Head","Open Play",FALSE,0.09935663
+70286,"2012/2013",18,109.4,36.6,"Saved","Head","Open Play",FALSE,0.08353965
+70286,"2012/2013",21,94.1,44.3,"Blocked","Left Foot","Open Play",TRUE,0.03230332
+70286,"2012/2013",46,116,51.3,"Blocked","Right Foot","Open Play",FALSE,0.027923081
+70286,"2012/2013",81,96.7,37.5,"Blocked","Left Foot","Free Kick",FALSE,0.08679021
+70286,"2012/2013",83,102.6,41.3,"Blocked","Left Foot","Open Play",FALSE,0.09833991
+70309,"2012/2013",1,106.3,40,"Off T","Left Foot","Open Play",FALSE,0.1383548
+70309,"2012/2013",15,104.8,36.5,"Goal","Left Foot","Open Play",FALSE,0.32664096
+70309,"2012/2013",59,99.3,47.2,"Goal","Left Foot","Open Play",TRUE,0.040221043
+70300,"2012/2013",30,114.3,40.4,"Goal","Left Foot","Open Play",FALSE,0.5900462
+70300,"2012/2013",60,93.3,45.9,"Goal","Left Foot","Free Kick",FALSE,0.058905866
+70300,"2012/2013",69,108.3,28.6,"Off T","Left Foot","Open Play",FALSE,0.09110656
+70300,"2012/2013",75,97,54.5,"Off T","Left Foot","Free Kick",FALSE,0.045839425
+70295,"2012/2013",15,105.8,33.2,"Goal","Left Foot","Open Play",FALSE,0.2714804
+70295,"2012/2013",24,104.8,31.5,"Goal","Left Foot","Open Play",FALSE,0.071731985
+70295,"2012/2013",43,100.4,44,"Blocked","Left Foot","Open Play",FALSE,0.0395646
+70295,"2012/2013",82,108.1,35.1,"Saved to Post","Left Foot","Open Play",FALSE,0.083965614
+70307,"2012/2013",7,92.8,40.9,"Post","Left Foot","Free Kick",FALSE,0.0628339
+70307,"2012/2013",39,107.6,28.2,"Goal","Left Foot","Open Play",FALSE,0.11749597
+70307,"2012/2013",56,106.8,31,"Goal","Left Foot","Open Play",FALSE,0.2982132
+70307,"2012/2013",67,107.9,27.8,"Blocked","Left Foot","Open Play",FALSE,0.06356098
+70307,"2012/2013",71,107.9,30.5,"Saved","Left Foot","Open Play",TRUE,0.082885
+70307,"2012/2013",92,116.4,53.8,"Saved","Left Foot","Open Play",FALSE,0.025226995
+70305,"2012/2013",87,112,43,"Goal","Left Foot","Open Play",FALSE,0.32130447
+266827,"2012/2013",26,104.8,28.1,"Goal","Right Foot","Open Play",FALSE,0.498386
+266827,"2012/2013",30,100.1,37,"Blocked","Left Foot","Open Play",FALSE,0.07556472
+266827,"2012/2013",60,103,40.4,"Blocked","Left Foot","Open Play",FALSE,0.09650336
+267502,"2012/2013",58,95.2,41.6,"Blocked","Left Foot","Open Play",FALSE,0.024508284
+267502,"2012/2013",63,104.7,25.6,"Blocked","Left Foot","Open Play",FALSE,0.032221097
+267502,"2012/2013",66,102.7,45.5,"Goal","Left Foot","Open Play",FALSE,0.061398767
+267502,"2012/2013",68,106.2,37,"Blocked","Head","Open Play",FALSE,0.09850276
+267502,"2012/2013",86,93.7,37.3,"Off T","Left Foot","Free Kick",FALSE,0.06918991
+70271,"2012/2013",16,96.2,43.3,"Blocked","Left Foot","Free Kick",FALSE,0.08399197
+70271,"2012/2013",21,112.4,50.5,"Saved","Right Foot","Open Play",FALSE,0.09481402
+70271,"2012/2013",28,94.5,42.7,"Off T","Left Foot","Free Kick",FALSE,0.07533403
+70271,"2012/2013",34,96.2,48.9,"Off T","Left Foot","Free Kick",FALSE,0.06263957
+70271,"2012/2013",59,110.9,37.6,"Goal","Left Foot","Open Play",FALSE,0.09493487
+70271,"2012/2013",65,93.3,42.8,"Off T","Left Foot","Open Play",TRUE,0.030892916
+70271,"2012/2013",84,98.4,37.9,"Off T","Left Foot","Open Play",FALSE,0.043700784
+70294,"2012/2013",35,91.7,34.5,"Saved","Left Foot","Free Kick",FALSE,0.052480463
+70294,"2012/2013",37,113.5,46.3,"Saved","Right Foot","Open Play",FALSE,0.2643163
+70294,"2012/2013",41,114.1,45.3,"Off T","Left Foot","Open Play",TRUE,0.13328063
+70294,"2012/2013",49,112.5,36.6,"Goal","Right Foot","Open Play",FALSE,0.5249159
+70294,"2012/2013",72,93.3,35,"Goal","Left Foot","Free Kick",FALSE,0.06192048
+70294,"2012/2013",83,103.9,48,"Off T","Left Foot","Open Play",FALSE,0.043369733
+70294,"2012/2013",92,107.4,49.2,"Saved","Right Foot","Open Play",FALSE,0.2854799
+70262,"2012/2013",34,87,43.3,"Saved","Left Foot","Free Kick",FALSE,0.027295055
+70262,"2012/2013",36,116.8,29.2,"Saved","Left Foot","Open Play",TRUE,0.049367737
+70262,"2012/2013",43,89.3,48.9,"Saved","Left Foot","Open Play",FALSE,0.022888191
+70262,"2012/2013",58,100.7,35.1,"Saved","Right Foot","Open Play",FALSE,0.07913254
+70262,"2012/2013",74,113,41.7,"Goal","Left Foot","Open Play",FALSE,0.495601
+70262,"2012/2013",79,104.4,42.2,"Goal","Left Foot","Open Play",TRUE,0.1028128
+70262,"2012/2013",88,97.6,26.2,"Blocked","Left Foot","Open Play",TRUE,0.023690827
+70292,"2012/2013",73,108.2,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+70292,"2012/2013",77,115.1,40.4,"Goal","Left Foot","Open Play",FALSE,0.7106737
+266066,"2013/2014",20,107.8,52,"Saved","Left Foot","Open Play",FALSE,0.10380528
+266066,"2013/2014",23,90.6,36.1,"Goal","Left Foot","Free Kick",FALSE,0.041345973
+266066,"2013/2014",28,119.4,47.6,"Off T","Right Foot","Open Play",FALSE,0.022053331
+266066,"2013/2014",31,105.8,23.6,"Off T","Left Foot","Open Play",FALSE,0.04754202
+266066,"2013/2014",37,110,39.4,"Off T","Head","Open Play",TRUE,0.23878762
+266066,"2013/2014",42,107.7,44.2,"Off T","Left Foot","Open Play",FALSE,0.18376863
+266066,"2013/2014",67,110.9,42.5,"Blocked","Right Foot","Open Play",FALSE,0.19104466
+266066,"2013/2014",70,98.9,35.7,"Blocked","Left Foot","Open Play",FALSE,0.053214643
+266066,"2013/2014",82,109.8,36.5,"Blocked","Left Foot","Open Play",FALSE,0.06969854
+266066,"2013/2014",82,109.8,36.9,"Post","Head","Open Play",TRUE,0.06068624
+266066,"2013/2014",86,93.6,46.2,"Blocked","Left Foot","Free Kick",FALSE,0.06312606
+267368,"2013/2014",14,108,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+267368,"2013/2014",40,100.4,42.9,"Off T","Left Foot","Open Play",FALSE,0.08107773
+267368,"2013/2014",71,107.2,38.4,"Off T","Left Foot","Open Play",FALSE,0.15036081
+267368,"2013/2014",85,108.1,40.2,"Saved","Left Foot","Penalty",FALSE,0.7835
+267368,"2013/2014",85,113.4,43.1,"Goal","Right Foot","Open Play",FALSE,0.5247219
+70301,"2013/2014",31,99.2,27.4,"Off T","Left Foot","Free Kick",FALSE,0.06705616
+70301,"2013/2014",34,102.1,50,"Blocked","Left Foot","Open Play",FALSE,0.03344689
+70301,"2013/2014",44,115.1,50.9,"Saved","Right Foot","Open Play",FALSE,0.12350366
+70301,"2013/2014",72,100.6,41.6,"Off T","Right Foot","Open Play",FALSE,0.10494022
+70301,"2013/2014",74,109.3,41.4,"Goal","Left Foot","Open Play",FALSE,0.3031983
+70301,"2013/2014",86,104,48.6,"Blocked","Left Foot","Open Play",FALSE,0.063750945
+70298,"2013/2014",7,108.9,54.9,"Off T","Right Foot","Open Play",FALSE,0.061465673
+70298,"2013/2014",10,114.5,35.5,"Goal","Left Foot","Open Play",FALSE,0.9187386
+70298,"2013/2014",38,108.8,46.2,"Goal","Right Foot","Open Play",TRUE,0.33590123
+70298,"2013/2014",40,107.4,35.2,"Goal","Left Foot","Open Play",TRUE,0.15263458
+70298,"2013/2014",56,97.1,33.7,"Saved","Left Foot","Open Play",FALSE,0.054042276
+70298,"2013/2014",60,102,40.7,"Saved","Left Foot","Open Play",TRUE,0.08750363
+70298,"2013/2014",81,113.3,33.7,"Off T","Left Foot","Open Play",FALSE,0.14047581
+70298,"2013/2014",83,109.8,34.2,"Saved","Left Foot","Open Play",TRUE,0.21236892
+70298,"2013/2014",87,107.4,42.3,"Saved","Left Foot","Open Play",TRUE,0.10576308
+70302,"2013/2014",51,88.5,48.4,"Blocked","Left Foot","Free Kick",FALSE,0.027522217
+70302,"2013/2014",60,112.1,52.9,"Saved","Right Foot","Open Play",FALSE,0.07310573
+70302,"2013/2014",74,99.8,41.8,"Saved","Left Foot","Open Play",FALSE,0.0876917
+70291,"2013/2014",21,110.1,34.5,"Off T","Left Foot","Open Play",FALSE,0.24496672
+70291,"2013/2014",44,93.8,51,"Blocked","Left Foot","Free Kick",FALSE,0.05044523
+70291,"2013/2014",45,100.9,46.3,"Blocked","Left Foot","Open Play",FALSE,0.050699823
+70291,"2013/2014",66,93.3,29.2,"Off T","Left Foot","Free Kick",FALSE,0.048328787
+267138,"2013/2014",6,100.2,58.3,"Blocked","Left Foot","Free Kick",FALSE,0.021906156
+267138,"2013/2014",17,110.9,38.4,"Off T","Head","Open Play",FALSE,0.1305592
+267138,"2013/2014",55,106.2,53.4,"Blocked","Right Foot","Open Play",FALSE,0.05197764
+267138,"2013/2014",62,93.6,28.2,"Saved","Left Foot","Free Kick",FALSE,0.043812662
+267138,"2013/2014",87,113,41.3,"Off T","Head","Open Play",TRUE,0.11844466
+267520,"2013/2014",7,113.3,45.2,"Goal","Head","Open Play",FALSE,0.27725428
+267520,"2013/2014",22,115.3,44.7,"Saved","Right Foot","Open Play",FALSE,0.3392145
+267520,"2013/2014",22,118.6,44.8,"Post","Left Foot","Open Play",FALSE,0.4429233
+267520,"2013/2014",31,104.9,52.8,"Blocked","Left Foot","Open Play",FALSE,0.06276519
+267520,"2013/2014",35,112.4,36.1,"Wayward","Left Foot","Open Play",FALSE,0.23084332
+267520,"2013/2014",42,109.8,34.1,"Saved","Left Foot","Open Play",FALSE,0.097477406
+267520,"2013/2014",48,104.7,39.8,"Saved","Left Foot","Open Play",FALSE,0.07382371
+267520,"2013/2014",51,101.5,43.8,"Saved","Left Foot","Open Play",FALSE,0.08706897
+267520,"2013/2014",51,107.4,37.4,"Off T","Left Foot","Open Play",FALSE,0.27526066
+70289,"2013/2014",16,107.6,48.1,"Saved","Left Foot","Open Play",FALSE,0.09128944
+70289,"2013/2014",33,98.2,56.1,"Blocked","Left Foot","Open Play",FALSE,0.023436697
+70289,"2013/2014",50,103.8,47.5,"Saved","Left Foot","Open Play",TRUE,0.07376627
+70289,"2013/2014",53,93.2,45.8,"Saved","Left Foot","Free Kick",FALSE,0.06449788
+70289,"2013/2014",56,86.6,36.3,"Saved","Left Foot","Free Kick",FALSE,0.027568148
+70289,"2013/2014",80,94.5,36.4,"Saved","Left Foot","Free Kick",FALSE,0.07580112
+70289,"2013/2014",82,108.2,37.9,"Goal","Right Foot","Open Play",FALSE,0.38154572
+267675,"2013/2014",43,101.9,33.6,"Goal","Left Foot","Open Play",FALSE,0.09063475
+267675,"2013/2014",55,101.6,36.3,"Goal","Left Foot","Open Play",FALSE,0.14504097
+70288,"2013/2014",12,109.9,48.3,"Blocked","Right Foot","Open Play",TRUE,0.071796544
+70288,"2013/2014",37,100.4,41.2,"Blocked","Left Foot","Open Play",FALSE,0.033394556
+70288,"2013/2014",40,81.5,43.5,"Off T","Left Foot","Free Kick",FALSE,0.007336542
+70288,"2013/2014",58,111.1,29.4,"Saved","Left Foot","Open Play",FALSE,0.2020344
+70288,"2013/2014",61,105,36.3,"Blocked","Left Foot","Open Play",FALSE,0.08620166
+70288,"2013/2014",87,103.3,40,"Blocked","Left Foot","Open Play",FALSE,0.033122838
+266074,"2013/2014",17,116.3,43.7,"Goal","Left Foot","Open Play",TRUE,0.23208407
+266074,"2013/2014",62,115.4,32.5,"Goal","Left Foot","Open Play",TRUE,0.079110585
+266074,"2013/2014",69,109.2,37.1,"Off T","Left Foot","Open Play",FALSE,0.24859396
+266074,"2013/2014",74,99.4,39.8,"Saved","Left Foot","Open Play",FALSE,0.05498684
+266074,"2013/2014",87,112.2,39.5,"Goal","Right Foot","Open Play",FALSE,0.2755329
+267567,"2013/2014",13,108,37.1,"Saved","Left Foot","Open Play",FALSE,0.28520012
+267567,"2013/2014",48,94.6,46.4,"Off T","Left Foot","Free Kick",FALSE,0.07061115
+267567,"2013/2014",59,103.9,34,"Off T","Left Foot","Open Play",TRUE,0.18014249
+267567,"2013/2014",73,100.9,41.3,"Goal","Left Foot","Free Kick",FALSE,0.08814868
+266201,"2013/2014",5,113,52.9,"Blocked","Right Foot","Open Play",FALSE,0.030168848
+266201,"2013/2014",24,99.2,48.6,"Saved","Left Foot","Open Play",FALSE,0.055463046
+266201,"2013/2014",30,97,43.8,"Blocked","Left Foot","Open Play",FALSE,0.036822177
+266201,"2013/2014",37,105,70.1,"Saved","Left Foot","Free Kick",FALSE,0.0075765387
+266201,"2013/2014",46,113,45.9,"Saved","Left Foot","Open Play",TRUE,0.17638569
+266201,"2013/2014",57,103.8,47,"Off T","Head","Open Play",FALSE,0.077574976
+266201,"2013/2014",59,95,49,"Blocked","Left Foot","Open Play",FALSE,0.032622773
+266201,"2013/2014",62,111.1,39.1,"Blocked","Head","Open Play",FALSE,0.10603739
+266201,"2013/2014",91,98.5,24,"Saved","Left Foot","Free Kick",FALSE,0.04456121
+266274,"2013/2014",4,103.6,47.8,"Blocked","Left Foot","Open Play",FALSE,0.09463094
+266274,"2013/2014",15,107.2,42,"Saved","Left Foot","Open Play",FALSE,0.45848468
+266274,"2013/2014",29,113.3,47.7,"Goal","Right Foot","Open Play",TRUE,0.4473116
+70293,"2013/2014",10,96,44,"Blocked","Left Foot","Open Play",TRUE,0.03464752
+70293,"2013/2014",20,109.8,51.9,"Off T","Left Foot","Open Play",FALSE,0.1055765
+70293,"2013/2014",41,108.3,62.8,"Blocked","Left Foot","Free Kick",FALSE,0.007616603
+265918,"2013/2014",13,109.2,45.6,"Post","Right Foot","Open Play",FALSE,0.1426737
+265918,"2013/2014",19,96.9,36.6,"Blocked","Left Foot","Free Kick",FALSE,0.0958465
+265918,"2013/2014",30,98.6,45.3,"Saved","Right Foot","Open Play",TRUE,0.09723625
+265918,"2013/2014",35,99.1,28.7,"Goal","Left Foot","Open Play",FALSE,0.15304357
+265918,"2013/2014",63,105.9,36.1,"Off T","Left Foot","Open Play",FALSE,0.23492363
+265918,"2013/2014",67,104.9,40.8,"Goal","Left Foot","Open Play",TRUE,0.10318899
+70277,"2013/2014",11,111.7,34.4,"Goal","Left Foot","Open Play",FALSE,0.21601507
+70277,"2013/2014",14,90.1,47.8,"Blocked","Left Foot","Free Kick",FALSE,0.035395075
+70277,"2013/2014",29,107.5,21,"Saved","Left Foot","Open Play",FALSE,0.010446826
+70277,"2013/2014",41,107.9,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+70277,"2013/2014",53,111.5,37,"Saved","Left Foot","Open Play",FALSE,0.44835877
+70277,"2013/2014",60,100.3,35.7,"Saved","Left Foot","Open Play",FALSE,0.122672446
+70277,"2013/2014",65,98.5,24.1,"Blocked","Left Foot","Free Kick",FALSE,0.045858845
+70283,"2013/2014",15,107.5,32.7,"Blocked","Left Foot","Open Play",FALSE,0.0855385
+70283,"2013/2014",34,96.1,52.3,"Off T","Left Foot","Free Kick",FALSE,0.05449356
+70283,"2013/2014",53,108.1,39.8,"Saved","Head","Open Play",FALSE,0.12299691
+70283,"2013/2014",82,93.9,39.9,"Off T","Left Foot","Free Kick",FALSE,0.063845485
+70283,"2013/2014",88,99,33.7,"Blocked","Left Foot","Open Play",FALSE,0.040369354
+70306,"2013/2014",9,114,47.1,"Saved","Left Foot","Open Play",FALSE,0.098732
+70306,"2013/2014",16,103.2,27,"Blocked","Right Foot","Open Play",FALSE,0.036900625
+70306,"2013/2014",16,112.2,35.1,"Off T","Head","Open Play",FALSE,0.22229522
+70306,"2013/2014",70,111.1,48.4,"Blocked","Left Foot","Open Play",FALSE,0.09586193
+70306,"2013/2014",76,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+70306,"2013/2014",82,96.1,22.9,"Saved","Left Foot","Open Play",FALSE,0.06544866
+70306,"2013/2014",84,96,24.1,"Off T","Left Foot","Free Kick",FALSE,0.03759378
+266256,"2013/2014",70,97.7,54.9,"Blocked","Left Foot","Free Kick",FALSE,0.05139264
+266613,"2013/2014",19,102,55.8,"Blocked","Left Foot","Open Play",TRUE,0.03036632
+266613,"2013/2014",20,103.6,32.9,"Blocked","Left Foot","Open Play",TRUE,0.07913588
+266613,"2013/2014",21,113.1,24.9,"Saved","Left Foot","Open Play",FALSE,0.01800863
+266613,"2013/2014",27,111,28.4,"Blocked","Left Foot","Open Play",FALSE,0.056670062
+266613,"2013/2014",50,104.1,46.9,"Saved","Right Foot","Open Play",FALSE,0.060088456
+266613,"2013/2014",53,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+266613,"2013/2014",89,96.8,48.8,"Blocked","Left Foot","Open Play",TRUE,0.023143789
+266613,"2013/2014",91,112.2,46.3,"Off T","Right Foot","Open Play",FALSE,0.322633
+266491,"2013/2014",18,98.8,39.6,"Blocked","Left Foot","Open Play",FALSE,0.05904703
+266491,"2013/2014",22,106.9,38.7,"Goal","Left Foot","Open Play",FALSE,0.10488644
+266491,"2013/2014",48,95.9,41.6,"Saved","Left Foot","Open Play",TRUE,0.03967076
+266491,"2013/2014",62,96.2,46,"Blocked","Left Foot","Open Play",FALSE,0.036719367
+266491,"2013/2014",75,106.4,33.5,"Off T","Left Foot","Open Play",FALSE,0.21352476
+265830,"2013/2014",68,109.3,39.7,"Off T","Head","Open Play",FALSE,0.08582908
+265830,"2013/2014",74,92,37.1,"Blocked","Left Foot","Free Kick",FALSE,0.052243784
+265830,"2013/2014",80,106.3,26.9,"Saved","Left Foot","Open Play",FALSE,0.06282647
+265857,"2013/2014",14,105.8,28.7,"Off T","Left Foot","Open Play",TRUE,0.10783732
+265857,"2013/2014",25,91.9,40.8,"Blocked","Left Foot","Free Kick",FALSE,0.04030618
+265857,"2013/2014",41,108.3,42.6,"Goal","Left Foot","Open Play",TRUE,0.08744124
+265857,"2013/2014",64,107.8,39.9,"Goal","Left Foot","Penalty",FALSE,0.7835
+265857,"2013/2014",72,102.1,49.4,"Blocked","Left Foot","Open Play",TRUE,0.051266633
+265857,"2013/2014",83,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+266603,"2013/2014",9,99.4,31.6,"Saved","Left Foot","Open Play",FALSE,0.043533392
+266603,"2013/2014",32,98.1,31.4,"Saved","Left Foot","Free Kick",FALSE,0.08181717
+266603,"2013/2014",34,102,40.6,"Saved","Left Foot","Open Play",FALSE,0.07041894
+266603,"2013/2014",47,112.1,49.8,"Saved","Right Foot","Open Play",FALSE,0.16631934
+266603,"2013/2014",82,95.2,35.5,"Saved","Left Foot","Free Kick",FALSE,0.085773945
+265837,"2013/2014",35,101,38.7,"Goal","Left Foot","Open Play",FALSE,0.10507077
+265837,"2013/2014",55,113.5,36.1,"Wayward","Head","Open Play",TRUE,0.16038682
+265837,"2013/2014",69,106.8,34,"Blocked","Left Foot","Open Play",FALSE,0.08769571
+265837,"2013/2014",88,105.4,28.9,"Blocked","Left Foot","Open Play",FALSE,0.05196655
+266462,"2013/2014",78,96.2,30.5,"Off T","Left Foot","Open Play",FALSE,0.036927894
+266462,"2013/2014",81,114.9,46,"Saved","Left Foot","Open Play",FALSE,0.091631524
+267192,"2013/2014",19,109.9,57,"Blocked","Left Foot","Open Play",TRUE,0.013845999
+267192,"2013/2014",24,88.9,48.9,"Blocked","Left Foot","Free Kick",FALSE,0.030078566
+267192,"2013/2014",27,110.5,49.4,"Off T","Left Foot","Open Play",FALSE,0.14585128
+267192,"2013/2014",45,108.5,45.2,"Off T","Left Foot","Open Play",FALSE,0.122476146
+267192,"2013/2014",46,97.3,41.3,"Blocked","Left Foot","Open Play",TRUE,0.031239774
+267192,"2013/2014",56,112.1,49.5,"Saved","Right Foot","Open Play",FALSE,0.22949053
+267192,"2013/2014",78,106,28,"Saved","Left Foot","Open Play",FALSE,0.052950285
+267192,"2013/2014",80,107.8,50.5,"Saved","Left Foot","Open Play",FALSE,0.067093164
+267192,"2013/2014",90,100.9,32,"Saved","Left Foot","Open Play",FALSE,0.07080673
+267192,"2013/2014",92,117.5,52.3,"Saved","Right Foot","Open Play",FALSE,0.016607914
+266420,"2013/2014",20,100.7,46.2,"Goal","Left Foot","Open Play",FALSE,0.06270086
+266420,"2013/2014",25,103.6,39.4,"Off T","Left Foot","Open Play",FALSE,0.06701667
+267183,"2014/2015",16,105.7,39.1,"Off T","Head","Open Play",FALSE,0.089962654
+267183,"2014/2015",22,93.5,27.6,"Blocked","Left Foot","Free Kick",FALSE,0.044288155
+267183,"2014/2015",72,97.9,43.6,"Off T","Left Foot","Open Play",TRUE,0.043053918
+267183,"2014/2015",76,111.1,29.6,"Blocked","Right Foot","Open Play",FALSE,0.09061506
+267183,"2014/2015",86,106.8,31.1,"Saved","Left Foot","Open Play",FALSE,0.09575085
+265835,"2014/2015",7,102.2,33.4,"Saved","Left Foot","Open Play",FALSE,0.14410377
+265835,"2014/2015",20,96,36.2,"Goal","Left Foot","Free Kick",FALSE,0.07761277
+265835,"2014/2015",71,117.3,43,"Goal","Right Foot","Open Play",FALSE,0.85799444
+265835,"2014/2015",77,102.8,36.3,"Goal","Left Foot","Open Play",FALSE,0.08742323
+265835,"2014/2015",88,106,30.1,"Saved","Left Foot","Open Play",FALSE,0.09054212
+266838,"2014/2015",14,93.5,52.1,"Off T","Left Foot","Free Kick",FALSE,0.04238151
+266838,"2014/2015",25,110.1,38.4,"Off T","Other","Open Play",FALSE,0.15268506
+265963,"2014/2015",8,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+265963,"2014/2015",19,102.1,48.8,"Off T","Left Foot","Open Play",FALSE,0.06093577
+265963,"2014/2015",46,108.5,54,"Goal","Left Foot","Open Play",FALSE,0.030443307
+265963,"2014/2015",71,116,29.5,"Saved","Left Foot","Open Play",TRUE,0.104130045
+265963,"2014/2015",82,97.2,34.7,"Saved","Left Foot","Free Kick",FALSE,0.07532283
+266117,"2014/2015",61,114.8,36,"Goal","Head","Open Play",FALSE,0.3282775
+266117,"2014/2015",77,102.3,50.3,"Saved","Left Foot","Open Play",FALSE,0.047822054
+266117,"2014/2015",81,109.1,42.8,"Goal","Right Foot","Open Play",FALSE,0.39809617
+266916,"2014/2015",31,109.2,48.3,"Off T","Left Foot","Open Play",FALSE,0.3683019
+266916,"2014/2015",55,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+266916,"2014/2015",62,114.3,40.5,"Goal","Left Foot","Open Play",FALSE,0.6681712
+266916,"2014/2015",66,99.6,52.9,"Saved","Left Foot","Free Kick",FALSE,0.06730314
+266916,"2014/2015",67,116.2,31.8,"Goal","Left Foot","Open Play",FALSE,0.46639612
+266916,"2014/2015",86,119.5,47.8,"Off T","Right Foot","Open Play",FALSE,0.03505966
+267197,"2014/2015",4,113.5,36.1,"Goal","Head","Open Play",FALSE,0.24557361
+267197,"2014/2015",14,108.7,35.5,"Saved","Head","Open Play",TRUE,0.05071556
+267197,"2014/2015",16,99.2,47.4,"Saved","Left Foot","Open Play",FALSE,0.06101364
+267197,"2014/2015",16,100.3,47.3,"Off T","Left Foot","Open Play",FALSE,0.047494877
+267197,"2014/2015",58,112.2,45.3,"Goal","Right Foot","Open Play",FALSE,0.69642335
+70264,"2014/2015",17,108.7,46,"Saved","Left Foot","Open Play",TRUE,0.119342186
+70264,"2014/2015",51,95.3,40.6,"Post","Left Foot","Free Kick",FALSE,0.08094052
+70264,"2014/2015",52,94.5,41.2,"Blocked","Left Foot","Open Play",FALSE,0.028641544
+70264,"2014/2015",57,98.4,60.7,"Saved","Left Foot","Free Kick",FALSE,0.01142424
+70264,"2014/2015",68,109.2,36.5,"Off T","Head","Open Play",FALSE,0.16498986
+70264,"2014/2015",81,99.4,37.8,"Blocked","Left Foot","Open Play",FALSE,0.03479848
+70264,"2014/2015",82,104.7,41.5,"Blocked","Right Foot","Open Play",FALSE,0.060427908
+70273,"2014/2015",36,109.8,38.8,"Off T","Head","Open Play",FALSE,0.09075199
+70273,"2014/2015",40,106.7,32.8,"Blocked","Left Foot","Open Play",FALSE,0.058957174
+267301,"2014/2015",29,106.7,33.3,"Saved","Left Foot","Open Play",TRUE,0.06628962
+267301,"2014/2015",31,109.3,30.3,"Blocked","Left Foot","Open Play",FALSE,0.20303231
+267301,"2014/2015",33,108.2,44.9,"Off T","Head","Open Play",FALSE,0.18907097
+267301,"2014/2015",63,112.7,25.5,"Saved","Left Foot","Open Play",FALSE,0.033692606
+267301,"2014/2015",72,98.6,34.4,"Off T","Left Foot","Free Kick",FALSE,0.08300961
+267301,"2014/2015",79,88.8,45.8,"Post","Left Foot","Free Kick",FALSE,0.035587914
+265896,"2014/2015",19,115.3,48.5,"Saved","Left Foot","Open Play",TRUE,0.2024605
+265896,"2014/2015",24,103.2,35.9,"Off T","Left Foot","Open Play",FALSE,0.103330195
+265896,"2014/2015",43,108.1,39,"Saved","Head","Open Play",FALSE,0.14403202
+265896,"2014/2015",61,107.1,40.7,"Wayward","Head","Open Play",FALSE,0.052678995
+265896,"2014/2015",66,115.8,50.9,"Saved","Left Foot","Open Play",FALSE,0.061743148
+265896,"2014/2015",73,107.8,27.6,"Goal","Left Foot","Open Play",FALSE,0.08504247
+265896,"2014/2015",88,104.3,45.6,"Saved","Left Foot","Open Play",FALSE,0.08588108
+265896,"2014/2015",92,112.6,45.1,"Saved","Head","Open Play",FALSE,0.26542023
+265866,"2014/2015",11,109.8,39.4,"Blocked","Left Foot","Open Play",FALSE,0.10875897
+265866,"2014/2015",21,98.4,48.3,"Blocked","Left Foot","Open Play",TRUE,0.025427207
+265866,"2014/2015",26,107.1,41.3,"Saved","Left Foot","Open Play",FALSE,0.14467472
+265866,"2014/2015",41,93.3,34.3,"Blocked","Left Foot","Free Kick",FALSE,0.06007076
+265866,"2014/2015",46,106.8,42.9,"Goal","Head","Open Play",FALSE,0.09478591
+265866,"2014/2015",67,100.4,40.6,"Off T","Left Foot","Open Play",FALSE,0.059248198
+265866,"2014/2015",77,112.5,40.9,"Off T","Head","Open Play",FALSE,0.17990799
+265866,"2014/2015",79,118.2,39,"Goal","Left Foot","Open Play",FALSE,0.7929378
+267400,"2014/2015",12,104.9,46.8,"Saved","Head","Open Play",FALSE,0.106727555
+267400,"2014/2015",32,104.1,58.1,"Goal","Left Foot","Open Play",FALSE,0.020557564
+267400,"2014/2015",83,93.5,24.3,"Blocked","Left Foot","Free Kick",FALSE,0.024238471
+267400,"2014/2015",84,90,51.6,"Saved","Left Foot","Free Kick",FALSE,0.024892746
+267400,"2014/2015",87,100.3,58.3,"Saved","Left Foot","Free Kick",FALSE,0.020531192
+266406,"2014/2015",3,100.7,49.6,"Saved","Left Foot","Open Play",TRUE,0.05719138
+266406,"2014/2015",27,104.1,62.4,"Saved to Post","Left Foot","Free Kick",FALSE,0.008968028
+266406,"2014/2015",65,87.2,40.3,"Saved Off Target","Left Foot","Free Kick",FALSE,0.0237
+266406,"2014/2015",66,110.8,38.9,"Off T","Head","Open Play",FALSE,0.1153435
+266406,"2014/2015",71,107.4,30.3,"Blocked","Left Foot","Open Play",FALSE,0.10813911
+266406,"2014/2015",76,107.4,43.8,"Blocked","Right Foot","Open Play",FALSE,0.0880264
+266406,"2014/2015",81,107.9,45.6,"Blocked","Left Foot","Open Play",FALSE,0.095422894
+266406,"2014/2015",81,117,50.4,"Saved","Left Foot","Open Play",FALSE,0.05953009
+267085,"2014/2015",21,102.8,30.8,"Saved","Left Foot","Open Play",TRUE,0.052971486
+267085,"2014/2015",21,113.1,39.1,"Saved","Left Foot","Open Play",FALSE,0.47808263
+267085,"2014/2015",47,93,55.3,"Blocked","Left Foot","Free Kick",FALSE,0.024661323
+267085,"2014/2015",92,89,38.3,"Off T","Left Foot","Free Kick",FALSE,0.030988263
+267561,"2014/2015",13,114.8,47.4,"Saved","Right Foot","Open Play",FALSE,0.12963893
+267561,"2014/2015",34,112.5,30.5,"Goal","Left Foot","Open Play",FALSE,0.19879256
+267561,"2014/2015",60,94.2,33.6,"Off T","Left Foot","Free Kick",FALSE,0.06351588
+267561,"2014/2015",81,104,44.6,"Off T","Left Foot","Open Play",FALSE,0.112893455
+267561,"2014/2015",83,113.3,48.1,"Off T","Right Foot","Open Play",FALSE,0.25670928
+267561,"2014/2015",89,101,46.7,"Blocked","Left Foot","Open Play",FALSE,0.041328713
+267561,"2014/2015",89,110,38.3,"Off T","Left Foot","Open Play",FALSE,0.31955495
+266148,"2014/2015",29,93.8,28.2,"Off T","Left Foot","Free Kick",FALSE,0.047456406
+266045,"2014/2015",7,105.9,42.8,"Saved","Head","Open Play",FALSE,0.071746714
+266045,"2014/2015",69,103.1,39.4,"Blocked","Left Foot","Open Play",FALSE,0.05324051
+266045,"2014/2015",84,102,34.2,"Saved","Left Foot","Open Play",FALSE,0.119053654
+266045,"2014/2015",86,102.9,41.8,"Off T","Left Foot","Open Play",TRUE,0.10377024
+70303,"2014/2015",8,110,53.5,"Off T","Right Foot","Open Play",FALSE,0.07427039
+70303,"2014/2015",28,116.2,50.8,"Saved","Right Foot","Open Play",FALSE,0.07840147
+70303,"2014/2015",41,104.7,36.6,"Off T","Head","Open Play",FALSE,0.117516816
+70303,"2014/2015",63,109,37.3,"Blocked","Left Foot","Open Play",TRUE,0.09201705
+70303,"2014/2015",65,89.2,31.2,"Blocked","Left Foot","Free Kick",FALSE,0.02971758
+70303,"2014/2015",83,100.1,46.9,"Saved","Left Foot","Open Play",TRUE,0.059755288
+70303,"2014/2015",86,112.6,43.7,"Goal","Left Foot","Open Play",FALSE,0.2288875
+266240,"2014/2015",64,92.8,34.7,"Off T","Left Foot","Free Kick",FALSE,0.06321311
+266240,"2014/2015",70,101.5,35.7,"Off T","Left Foot","Open Play",FALSE,0.09112588
+267597,"2014/2015",18,98.3,33.7,"Blocked","Left Foot","Free Kick",FALSE,0.08316459
+267597,"2014/2015",52,112.2,38.1,"Blocked","Head","Open Play",FALSE,0.32233873
+267597,"2014/2015",54,100,40.2,"Goal","Right Foot","Open Play",FALSE,0.06276511
+266794,"2014/2015",20,97.9,60.3,"Off T","Left Foot","Free Kick",FALSE,0.01067095
+266794,"2014/2015",54,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+266794,"2014/2015",79,93.5,42.1,"Saved","Left Foot","Free Kick",FALSE,0.06638451
+266794,"2014/2015",87,105.1,31.2,"Goal","Left Foot","Open Play",FALSE,0.09450401
+267343,"2014/2015",35,106.7,48,"Off T","Right Foot","Open Play",FALSE,0.11771233
+267343,"2014/2015",45,114.4,39.4,"Saved","Left Foot","Open Play",FALSE,0.5433782
+267343,"2014/2015",64,95.3,57,"Off T","Left Foot","Free Kick",FALSE,0.018530168
+267343,"2014/2015",69,111.3,40.8,"Goal","Right Foot","Open Play",FALSE,0.66974026
+267343,"2014/2015",80,109.1,50.6,"Off T","Left Foot","Open Play",FALSE,0.09428223
+267343,"2014/2015",86,115.8,48.3,"Saved","Right Foot","Open Play",FALSE,0.24489918
+266631,"2014/2015",11,104.5,30.3,"Saved","Left Foot","Open Play",TRUE,0.054865986
+266631,"2014/2015",12,110.2,38.6,"Saved","Head","Open Play",FALSE,0.14381783
+266631,"2014/2015",17,100,31.6,"Off T","Left Foot","Open Play",FALSE,0.045610327
+266631,"2014/2015",19,108.4,36.8,"Blocked","Head","Open Play",FALSE,0.12449091
+266631,"2014/2015",33,109.7,62.7,"Post","Left Foot","Free Kick",FALSE,0.0076346844
+266631,"2014/2015",64,108.4,34.4,"Goal","Left Foot","Open Play",TRUE,0.05204513
+266631,"2014/2015",89,95.9,26.8,"Saved","Left Foot","Free Kick",FALSE,0.04884698
+266320,"2014/2015",29,96.1,42.8,"Post","Left Foot","Free Kick",FALSE,0.07823147
+266320,"2014/2015",32,113.8,50.8,"Blocked","Right Foot","Open Play",TRUE,0.10722284
+266320,"2014/2015",45,96.7,36.4,"Goal","Left Foot","Open Play",FALSE,0.03997891
+266320,"2014/2015",49,102,42,"Goal","Right Foot","Open Play",TRUE,0.103503406
+266320,"2014/2015",69,93.8,34.9,"Off T","Left Foot","Free Kick",FALSE,0.061639562
+266320,"2014/2015",80,108.2,47,"Goal","Right Foot","Open Play",FALSE,0.18947907
+266230,"2014/2015",9,109.2,38.8,"Saved","Left Foot","Open Play",FALSE,0.12177422
+266230,"2014/2015",9,105,34.5,"Goal","Head","Open Play",FALSE,0.12850176
+266230,"2014/2015",32,113.8,34.5,"Goal","Left Foot","Open Play",TRUE,0.34893295
+266230,"2014/2015",34,108.6,51.2,"Off T","Right Foot","Open Play",FALSE,0.13248008
+266230,"2014/2015",61,106.7,52.1,"Goal","Left Foot","Open Play",FALSE,0.0623865
+266230,"2014/2015",64,89.9,50.8,"Off T","Left Foot","Free Kick",FALSE,0.028949026
+266230,"2014/2015",76,110.2,41,"Blocked","Left Foot","Open Play",FALSE,0.115191296
+266525,"2014/2015",39,110.9,46.4,"Off T","Right Foot","Open Play",FALSE,0.18182975
+266525,"2014/2015",63,99.1,57.8,"Post","Left Foot","Free Kick",FALSE,0.0314552
+266525,"2014/2015",93,106.2,38.5,"Saved","Left Foot","Open Play",FALSE,0.4103609
+266525,"2014/2015",93,110.1,39.8,"Goal","Left Foot","Open Play",FALSE,0.8206163
+266560,"2014/2015",79,91.4,36.6,"Blocked","Left Foot","Free Kick",FALSE,0.044684798
+266560,"2014/2015",91,110,29.7,"Blocked","Left Foot","Open Play",FALSE,0.057194203
+266846,"2014/2015",36,103.3,33.4,"Blocked","Left Foot","Open Play",FALSE,0.05451366
+266846,"2014/2015",48,104.8,30.6,"Blocked","Left Foot","Open Play",TRUE,0.05606797
+266846,"2014/2015",81,105.6,41.2,"Goal","Right Foot","Open Play",FALSE,0.07444693
+266846,"2014/2015",90,111.4,48,"Goal","Right Foot","Open Play",FALSE,0.080999054
+266531,"2014/2015",24,118.5,31.3,"Goal","Left Foot","Open Play",TRUE,0.031681888
+266531,"2014/2015",56,105.4,29.8,"Post","Left Foot","Open Play",FALSE,0.20167184
+266531,"2014/2015",67,94.6,25.1,"Blocked","Left Foot","Free Kick",FALSE,0.04105237
+266531,"2014/2015",76,111.5,41.7,"Blocked","Left Foot","Open Play",TRUE,0.17526214
+266921,"2014/2015",22,96.3,40.7,"Off T","Left Foot","Open Play",FALSE,0.046120923
+266921,"2014/2015",41,105.3,31.7,"Goal","Left Foot","Open Play",FALSE,0.18285908
+266921,"2014/2015",62,104.5,45.5,"Goal","Left Foot","Open Play",FALSE,0.18167733
+267499,"2014/2015",8,108.4,41.5,"Blocked","Head","Open Play",FALSE,0.07086184
+267499,"2014/2015",8,113.9,45.2,"Saved","Left Foot","Open Play",FALSE,0.16081515
+267499,"2014/2015",8,112.9,47.6,"Saved","Left Foot","Open Play",FALSE,0.1020385
+267499,"2014/2015",27,114.5,39.8,"Post","Head","Open Play",FALSE,0.5651879
+267499,"2014/2015",78,108.1,45.6,"Post","Head","Open Play",FALSE,0.08707727
+267499,"2014/2015",92,107.1,43.1,"Saved","Right Foot","Open Play",TRUE,0.30359948
+266741,"2014/2015",6,102.2,46.3,"Off T","Left Foot","Open Play",TRUE,0.09211749
+266741,"2014/2015",31,88.6,46.6,"Off T","Left Foot","Free Kick",FALSE,0.027717026
+266741,"2014/2015",33,106.6,55.3,"Saved","Left Foot","Open Play",FALSE,0.050834134
+266741,"2014/2015",37,110.2,49.4,"Goal","Right Foot","Open Play",TRUE,0.22661938
+266741,"2014/2015",40,107.9,37.5,"Off T","Right Foot","Open Play",FALSE,0.13667023
+266741,"2014/2015",44,114.9,51,"Off T","Right Foot","Open Play",TRUE,0.07435693
+266741,"2014/2015",58,112.6,39.8,"Goal","Right Foot","Open Play",FALSE,0.6821315
+266741,"2014/2015",64,108,40,"Goal","Left Foot","Penalty",FALSE,0.7835
+266741,"2014/2015",85,101,45.9,"Saved","Left Foot","Open Play",TRUE,0.056671873
+266871,"2014/2015",14,91.6,54.6,"Goal","Left Foot","Free Kick",FALSE,0.020955082
+266871,"2014/2015",43,101.3,46,"Blocked","Left Foot","Open Play",FALSE,0.054484632
+266871,"2014/2015",59,106,31.8,"Off T","Left Foot","Open Play",FALSE,0.07153651
+266871,"2014/2015",61,114.4,36.6,"Wayward","Left Foot","Open Play",FALSE,0.40371436
+266967,"2014/2015",1,109.9,38.3,"Blocked","Left Foot","Open Play",FALSE,0.094198145
+266967,"2014/2015",29,105.2,43,"Blocked","Left Foot","Open Play",FALSE,0.08475671
+266967,"2014/2015",30,108.1,40.1,"Goal","Left Foot","Penalty",FALSE,0.7835
+266967,"2014/2015",53,107.7,42.4,"Goal","Head","Open Play",FALSE,0.069931775
+266929,"2014/2015",12,103,39.3,"Saved","Left Foot","Open Play",TRUE,0.14506325
+266929,"2014/2015",53,114.1,34.5,"Off T","Left Foot","Open Play",TRUE,0.0879483
+266929,"2014/2015",61,104.3,35.9,"Blocked","Left Foot","Open Play",TRUE,0.03948969
+266929,"2014/2015",89,107.8,36.7,"Off T","Left Foot","Open Play",FALSE,0.30351824
+266770,"2014/2015",22,96.1,33.1,"Blocked","Left Foot","Open Play",FALSE,0.033060413
+266770,"2014/2015",41,108.2,40.1,"Off T","Left Foot","Penalty",FALSE,0.7835
+266770,"2014/2015",76,102.8,46.3,"Goal","Right Foot","Open Play",FALSE,0.13352205
+266142,"2014/2015",8,92,45.6,"Blocked","Left Foot","Open Play",FALSE,0.024927953
+266142,"2014/2015",9,105.3,30.8,"Blocked","Left Foot","Open Play",TRUE,0.04538518
+266142,"2014/2015",13,105.7,50.9,"Goal","Left Foot","Open Play",FALSE,0.05854042
+266142,"2014/2015",44,100.7,25.6,"Saved","Left Foot","Free Kick",FALSE,0.0632795
+266142,"2014/2015",60,103,33,"Blocked","Left Foot","Open Play",FALSE,0.039789546
+266142,"2014/2015",73,87.3,47.5,"Blocked","Left Foot","Free Kick",FALSE,0.02262794
